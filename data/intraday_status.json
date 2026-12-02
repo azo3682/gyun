@@ -1,6 +1,45 @@
 {
-  "checked_at": "2026-12-02T09:20:21+09:00",
+  "checked_at": "2026-12-03T07:02:38+09:00",
   "kept": [],
-  "excluded": [],
+  "excluded": [
+    {
+      "stock_code": "069540",
+      "stock_name": "빛과전자",
+      "tech": {
+        "정배열": false,
+        "거래량급증": false,
+        "20일모멘텀": true,
+        "RSI과열아님": true,
+        "변동성수축(VCP)": false,
+        "RSI값": 53.5
+      },
+      "transition": false,
+      "passed": 2,
+      "total": 5,
+      "risky_disclosures": [],
+      "current_price": 3695.0,
+      "day_pct": 0.0,
+      "reason": "순매수 상위 10에서 이탈"
+    },
+    {
+      "stock_code": "018880",
+      "stock_name": "한온시스템",
+      "tech": {
+        "정배열": false,
+        "거래량급증": false,
+        "20일모멘텀": true,
+        "RSI과열아님": false,
+        "변동성수축(VCP)": false,
+        "RSI값": 74.2
+      },
+      "transition": false,
+      "passed": 1,
+      "total": 5,
+      "risky_disclosures": [],
+      "current_price": 3670.0,
+      "day_pct": 0.0,
+      "reason": "순매수 상위 10에서 이탈"
+    }
+  ],
   "new_candidates": []
 }
