@@ -1,56 +1,1418 @@
 {
-  "date": "2026-12-01",
-  "generated_at": "2026-12-01T04:42:24+09:00",
-  "buy_top10": [],
-  "sell_top10": [],
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T12:35:21+09:00",
+  "buy_top10": [
+    {
+      "ts": "2026-12-02T12:29:29+09:00",
+      "rank_type": "buy",
+      "rank": 4,
+      "stock_code": "069540",
+      "stock_name": "빛과전자",
+      "foreign_net": 176000.0,
+      "inst_net": 0.0,
+      "combined_net": 293000.0,
+      "tech": {
+        "정배열": false,
+        "거래량급증": true,
+        "20일모멘텀": false,
+        "RSI과열아님": true,
+        "변동성수축(VCP)": true,
+        "RSI값": 52.7
+      },
+      "transition": true,
+      "day_pct": 0.03779310344827591,
+      "volume_rank": 1,
+      "last_date": "20261202",
+      "last_close": 3762.0,
+      "valuation": {
+        "per": -9.91,
+        "pbr": 3.98,
+        "eps": -380.0,
+        "bps": 947.0
+      },
+      "market_risk_flags": [],
+      "fundamentals": null,
+      "score": null,
+      "passed": 3,
+      "total": 5,
+      "risky_disclosures": [],
+      "news": [
+        {
+          "title": "[특징주] 외국인·기관, 한온시스템 동반 순매수…삼성중공업 '엇갈린 ...",
+          "link": "https://www.newstnt.com/news/articleView.html?idxno=731812"
+        },
+        {
+          "title": "커지는 AI 데이터센터 시장…자람테크놀로지·파이버프로 &quot;우리도 수혜...",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510323"
+        },
+        {
+          "title": "빛과전자 주가, 12월 2일 장중 4,030원 11.17% 상승",
+          "link": "https://www.joongangenews.com/news/articleView.html?idxno=568095"
+        }
+      ],
+      "momentum": {
+        "cell": "강세·과열",
+        "ret5": 25.2,
+        "ret20": -3.7,
+        "ret60": 41.4,
+        "from_high": -37.2,
+        "rsi": 52.7,
+        "above_ma60": true,
+        "aligned": false,
+        "ma60_rising": true
+      },
+      "sector": "전기·전자",
+      "recent_disclosures": [
+        {
+          "date": "20261126",
+          "title": "주요사항보고서(자기전환사채만기전취득결정)",
+          "rcp_no": "20261126000654",
+          "category": "희석 우려",
+          "tone": "neg"
+        }
+      ],
+      "disclosure_summary": {
+        "tags": [
+          "희석 우려"
+        ],
+        "neg": [
+          "희석 우려"
+        ],
+        "risk": true,
+        "text": "⚠️희석 우려"
+      },
+      "flow": {
+        "cell": "순매도·보합",
+        "asof": "2026-12-01",
+        "n_rows": 29,
+        "frgn_streak": -1,
+        "orgn_streak": 1,
+        "frgn_prior_sell": 0,
+        "frgn_sum5": 339953,
+        "orgn_sum5": 1615
+      },
+      "tags": {
+        "sector": "전기·전자",
+        "momentum": {
+          "cell": "강세·과열",
+          "ret5": 25.2,
+          "ret20": -3.7,
+          "ret60": 41.4,
+          "from_high": -37.2,
+          "rsi": 52.7
+        },
+        "disclosures": [
+          "희석 우려"
+        ],
+        "disc_risk": true,
+        "flow": {
+          "cell": "순매도·보합",
+          "asof": "2026-12-01",
+          "n_rows": 29,
+          "frgn_streak": -1,
+          "orgn_streak": 1,
+          "frgn_prior_sell": 0,
+          "frgn_sum5": 339953,
+          "orgn_sum5": 1615
+        }
+      }
+    },
+    {
+      "ts": "2026-12-02T12:29:29+09:00",
+      "rank_type": "buy",
+      "rank": 1,
+      "stock_code": "018880",
+      "stock_name": "한온시스템",
+      "foreign_net": 502000.0,
+      "inst_net": 346000.0,
+      "combined_net": 1253000.0,
+      "tech": {
+        "정배열": false,
+        "거래량급증": true,
+        "20일모멘텀": true,
+        "RSI과열아님": false,
+        "변동성수축(VCP)": false,
+        "RSI값": 75.6
+      },
+      "transition": true,
+      "day_pct": 0.06395348837209291,
+      "volume_rank": 9,
+      "last_date": "20261202",
+      "last_close": 3660.0,
+      "valuation": {
+        "per": -14.22,
+        "pbr": 1.0,
+        "eps": -257.0,
+        "bps": 3671.0
+      },
+      "market_risk_flags": [],
+      "fundamentals": null,
+      "score": null,
+      "passed": 2,
+      "total": 5,
+      "risky_disclosures": [],
+      "news": [
+        {
+          "title": "[특징주] 외국인·기관, 한온시스템 동반 순매수…삼성중공업 '엇갈린 ...",
+          "link": "https://www.newstnt.com/news/articleView.html?idxno=731812"
+        },
+        {
+          "title": "8개월 늦은 공시에도 ‘벌점 0점·800만원’… 코스피 불성실공시, 작년...",
+          "link": "https://n.news.naver.com/mnews/article/366/0001208701?sid=101"
+        },
+        {
+          "title": "[종목 브리핑] 한온시스템 8.18% 올라 3440원 마감",
+          "link": "https://www.vegannews.co.kr/news/article.html?no=414789"
+        }
+      ],
+      "momentum": {
+        "cell": "약세·급반등",
+        "ret5": 17.1,
+        "ret20": 4.7,
+        "ret60": 4.7,
+        "from_high": -10.4,
+        "rsi": 75.6,
+        "above_ma60": true,
+        "aligned": false,
+        "ma60_rising": false
+      },
+      "sector": "기계·장비",
+      "recent_disclosures": [
+        {
+          "date": "20261130",
+          "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+          "rcp_no": "20261130000244",
+          "category": "기타",
+          "tone": "neutral"
+        }
+      ],
+      "disclosure_summary": {
+        "tags": [],
+        "neg": [],
+        "risk": false,
+        "text": "—"
+      },
+      "flow": {
+        "cell": "순매도·보합",
+        "asof": "2026-12-01",
+        "n_rows": 29,
+        "frgn_streak": -1,
+        "orgn_streak": 1,
+        "frgn_prior_sell": 0,
+        "frgn_sum5": 85443,
+        "orgn_sum5": 2636773
+      },
+      "tags": {
+        "sector": "기계·장비",
+        "momentum": {
+          "cell": "약세·급반등",
+          "ret5": 17.1,
+          "ret20": 4.7,
+          "ret60": 4.7,
+          "from_high": -10.4,
+          "rsi": 75.6
+        },
+        "disclosures": [],
+        "disc_risk": false,
+        "flow": {
+          "cell": "순매도·보합",
+          "asof": "2026-12-01",
+          "n_rows": 29,
+          "frgn_streak": -1,
+          "orgn_streak": 1,
+          "frgn_prior_sell": 0,
+          "frgn_sum5": 85443,
+          "orgn_sum5": 2636773
+        }
+      }
+    },
+    {
+      "ts": "2026-12-02T12:29:29+09:00",
+      "rank_type": "buy",
+      "rank": 6,
+      "stock_code": "011200",
+      "stock_name": "HMM",
+      "foreign_net": 200000.0,
+      "inst_net": -17000.0,
+      "combined_net": 221000.0,
+      "tech": {
+        "정배열": true,
+        "거래량급증": false,
+        "20일모멘텀": false,
+        "RSI과열아님": true,
+        "변동성수축(VCP)": true,
+        "RSI값": 69.3
+      },
+      "transition": false,
+      "day_pct": 0.008714596949890963,
+      "volume_rank": null,
+      "last_date": "20261202",
+      "last_close": 23150.0,
+      "valuation": {
+        "per": 11.84,
+        "pbr": 0.82,
+        "eps": 1955.0,
+        "bps": 28168.0
+      },
+      "market_risk_flags": [],
+      "fundamentals": null,
+      "score": null,
+      "passed": 3,
+      "total": 5,
+      "risky_disclosures": [],
+      "news": [
+        {
+          "title": "[특징주] 외국인·기관, 한온시스템 동반 순매수…삼성중공업 '엇갈린 ...",
+          "link": "https://www.newstnt.com/news/articleView.html?idxno=731812"
+        },
+        {
+          "title": "내년 컨테이너 운임 30% 하락 전망…HMM, 벌크 키운다",
+          "link": "https://n.news.naver.com/mnews/article/082/0001410009?sid=101"
+        },
+        {
+          "title": "EU, 해운 배출권 제출 의무 완화 추진…환적화물 탄소비용 줄어들 전망",
+          "link": "https://www.impacton.net/news/articleView.html?idxno=30941"
+        }
+      ],
+      "momentum": {
+        "cell": "약세",
+        "ret5": 4.5,
+        "ret20": -1.9,
+        "ret60": 8.4,
+        "from_high": -4.5,
+        "rsi": 69.3,
+        "above_ma60": true,
+        "aligned": true,
+        "ma60_rising": true
+      },
+      "sector": "운송·창고",
+      "recent_disclosures": [
+        {
+          "date": "20261127",
+          "title": "대규모기업집단현황공시[분기별공시(대표회사용)]",
+          "rcp_no": "20261127000387",
+          "category": "기타",
+          "tone": "neutral"
+        },
+        {
+          "date": "20261125",
+          "title": "임시주주총회결과",
+          "rcp_no": "20261125800134",
+          "category": "기타",
+          "tone": "neutral"
+        }
+      ],
+      "disclosure_summary": {
+        "tags": [],
+        "neg": [],
+        "risk": false,
+        "text": "—"
+      },
+      "flow": {
+        "cell": "연속 순매수",
+        "asof": "2026-12-01",
+        "n_rows": 29,
+        "frgn_streak": 14,
+        "orgn_streak": -3,
+        "frgn_prior_sell": 1,
+        "frgn_sum5": 995001,
+        "orgn_sum5": -22158
+      },
+      "tags": {
+        "sector": "운송·창고",
+        "momentum": {
+          "cell": "약세",
+          "ret5": 4.5,
+          "ret20": -1.9,
+          "ret60": 8.4,
+          "from_high": -4.5,
+          "rsi": 69.3
+        },
+        "disclosures": [],
+        "disc_risk": false,
+        "flow": {
+          "cell": "연속 순매수",
+          "asof": "2026-12-01",
+          "n_rows": 29,
+          "frgn_streak": 14,
+          "orgn_streak": -3,
+          "frgn_prior_sell": 1,
+          "frgn_sum5": 995001,
+          "orgn_sum5": -22158
+        }
+      }
+    },
+    {
+      "ts": "2026-12-02T12:29:29+09:00",
+      "rank_type": "buy",
+      "rank": 7,
+      "stock_code": "020120",
+      "stock_name": "키다리스튜디오",
+      "foreign_net": 210000.0,
+      "inst_net": 1000.0,
+      "combined_net": 210000.0,
+      "tech": {
+        "정배열": false,
+        "거래량급증": false,
+        "20일모멘텀": true,
+        "RSI과열아님": true,
+        "변동성수축(VCP)": true,
+        "RSI값": 69.2
+      },
+      "transition": false,
+      "day_pct": 0.05547226386806603,
+      "volume_rank": null,
+      "last_date": "20261202",
+      "last_close": 3520.0,
+      "valuation": {
+        "per": 19.66,
+        "pbr": 0.64,
+        "eps": 179.0,
+        "bps": 5485.0
+      },
+      "market_risk_flags": [],
+      "fundamentals": null,
+      "score": null,
+      "passed": 3,
+      "total": 5,
+      "risky_disclosures": [],
+      "news": [
+        {
+          "title": "해외 웹툰 성장 기대 커졌다…키다리스튜디오·핑거스토리 러브콜 쏟아...",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510347"
+        },
+        {
+          "title": "[Invest]찬바람 부는 PEF 회수 시장…올해 매각 한 건도 못한 곳 즐비",
+          "link": "https://www.investchosun.com/site/data/html_dir/2026/12/01/2026120180212.html"
+        },
+        {
+          "title": "[공시] 12월 2일, 코스피 상장사 56개 종목 자사주 매수 신청",
+          "link": "https://www.newstnt.com/news/articleView.html?idxno=731716"
+        }
+      ],
+      "momentum": {
+        "cell": "약세",
+        "ret5": -1.3,
+        "ret20": 4.9,
+        "ret60": -43.0,
+        "from_high": -62.8,
+        "rsi": 69.2,
+        "above_ma60": false,
+        "aligned": false,
+        "ma60_rising": false
+      },
+      "sector": "IT 서비스",
+      "recent_disclosures": [
+        {
+          "date": "20261130",
+          "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+          "rcp_no": "20261130000810",
+          "category": "기타",
+          "tone": "neutral"
+        }
+      ],
+      "disclosure_summary": {
+        "tags": [],
+        "neg": [],
+        "risk": false,
+        "text": "—"
+      },
+      "flow": {
+        "cell": "순매도·보합",
+        "asof": "2026-12-01",
+        "n_rows": 29,
+        "frgn_streak": -1,
+        "orgn_streak": 1,
+        "frgn_prior_sell": 0,
+        "frgn_sum5": 138347,
+        "orgn_sum5": -138743
+      },
+      "tags": {
+        "sector": "IT 서비스",
+        "momentum": {
+          "cell": "약세",
+          "ret5": -1.3,
+          "ret20": 4.9,
+          "ret60": -43.0,
+          "from_high": -62.8,
+          "rsi": 69.2
+        },
+        "disclosures": [],
+        "disc_risk": false,
+        "flow": {
+          "cell": "순매도·보합",
+          "asof": "2026-12-01",
+          "n_rows": 29,
+          "frgn_streak": -1,
+          "orgn_streak": 1,
+          "frgn_prior_sell": 0,
+          "frgn_sum5": 138347,
+          "orgn_sum5": -138743
+        }
+      }
+    },
+    {
+      "ts": "2026-12-02T12:29:29+09:00",
+      "rank_type": "buy",
+      "rank": 2,
+      "stock_code": "000660",
+      "stock_name": "SK하이닉스",
+      "foreign_net": 396000.0,
+      "inst_net": -115000.0,
+      "combined_net": 445000.0,
+      "tech": {
+        "정배열": false,
+        "거래량급증": false,
+        "20일모멘텀": false,
+        "RSI과열아님": true,
+        "변동성수축(VCP)": true,
+        "RSI값": 52.4
+      },
+      "transition": false,
+      "day_pct": 0.026190476190476097,
+      "volume_rank": null,
+      "last_date": "20261202",
+      "last_close": 1293000.0,
+      "valuation": {
+        "per": 21.92,
+        "pbr": 7.52,
+        "eps": 58955.0,
+        "bps": 171751.0
+      },
+      "market_risk_flags": [],
+      "fundamentals": null,
+      "score": null,
+      "passed": 2,
+      "total": 5,
+      "risky_disclosures": [],
+      "news": [
+        {
+          "title": "SK하이닉스(SK hynix), 반도체 양산 인프라 개방…소부장 기술 경쟁력이...",
+          "link": "https://www.koreaittimes.com/news/articleView.html?idxno=159683"
+        },
+        {
+          "title": "[Biz&amp;Law] SK하이닉스, 美 SSD 특허분쟁 합의…기술 리스크 완화",
+          "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=732609"
+        },
+        {
+          "title": "전남광주시·무안군, 군공항 이전 공동합의문 발표",
+          "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088957"
+        }
+      ],
+      "momentum": {
+        "cell": "약세·급반등",
+        "ret5": 25.5,
+        "ret20": -7.4,
+        "ret60": -19.0,
+        "from_high": -33.2,
+        "rsi": 52.4,
+        "above_ma60": false,
+        "aligned": false,
+        "ma60_rising": false
+      },
+      "sector": "전기·전자",
+      "recent_disclosures": [
+        {
+          "date": "20261201",
+          "title": "조회공시요구(풍문또는보도)에대한답변(부인)",
+          "rcp_no": "20261201800674",
+          "category": "기타",
+          "tone": "neutral"
+        },
+        {
+          "date": "20261201",
+          "title": "조회공시요구(풍문또는보도)",
+          "rcp_no": "20261201800250",
+          "category": "기타",
+          "tone": "neutral"
+        },
+        {
+          "date": "20261127",
+          "title": "풍문또는보도에대한해명(미확정)",
+          "rcp_no": "20261127801094",
+          "category": "기타",
+          "tone": "neutral"
+        },
+        {
+          "date": "20261127",
+          "title": "특수관계인에대한증여",
+          "rcp_no": "20261127000377",
+          "category": "기타",
+          "tone": "neutral"
+        },
+        {
+          "date": "20261127",
+          "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+          "rcp_no": "20261127000257",
+          "category": "기타",
+          "tone": "neutral"
+        },
+        {
+          "date": "20261125",
+          "title": "기업가치제고계획(자율공시)",
+          "rcp_no": "20261125800766",
+          "category": "기타",
+          "tone": "neutral"
+        }
+      ],
+      "disclosure_summary": {
+        "tags": [],
+        "neg": [],
+        "risk": false,
+        "text": "—"
+      },
+      "flow": {
+        "cell": "연속 순매수",
+        "asof": "2026-12-01",
+        "n_rows": 29,
+        "frgn_streak": 4,
+        "orgn_streak": -9,
+        "frgn_prior_sell": 10,
+        "frgn_sum5": 1478003,
+        "orgn_sum5": -1519029
+      },
+      "tags": {
+        "sector": "전기·전자",
+        "momentum": {
+          "cell": "약세·급반등",
+          "ret5": 25.5,
+          "ret20": -7.4,
+          "ret60": -19.0,
+          "from_high": -33.2,
+          "rsi": 52.4
+        },
+        "disclosures": [],
+        "disc_risk": false,
+        "flow": {
+          "cell": "연속 순매수",
+          "asof": "2026-12-01",
+          "n_rows": 29,
+          "frgn_streak": 4,
+          "orgn_streak": -9,
+          "frgn_prior_sell": 10,
+          "frgn_sum5": 1478003,
+          "orgn_sum5": -1519029
+        }
+      }
+    },
+    {
+      "ts": "2026-12-02T12:29:29+09:00",
+      "rank_type": "buy",
+      "rank": 3,
+      "stock_code": "082270",
+      "stock_name": "젬백스",
+      "foreign_net": 327000.0,
+      "inst_net": 8000.0,
+      "combined_net": 341000.0,
+      "tech": {
+        "정배열": false,
+        "거래량급증": true,
+        "20일모멘텀": true,
+        "RSI과열아님": false,
+        "변동성수축(VCP)": false,
+        "RSI값": 82.1
+      },
+      "transition": false,
+      "day_pct": 0.04842259721203224,
+      "volume_rank": null,
+      "last_date": "20261202",
+      "last_close": 14290.0,
+      "valuation": {
+        "per": -52.34,
+        "pbr": 10.58,
+        "eps": -273.0,
+        "bps": 1351.0
+      },
+      "market_risk_flags": [
+        "⚠️ 투자주의"
+      ],
+      "fundamentals": null,
+      "score": null,
+      "passed": 2,
+      "total": 5,
+      "risky_disclosures": [
+        "20261130 주권매매거래정지              (영업양수도)"
+      ],
+      "news": [
+        {
+          "title": "코스피 5400선 탈환…외국인 4400억 '폭풍 매수'",
+          "link": "http://www.newskr.kr/news/articleView.html?idxno=108462"
+        },
+        {
+          "title": "12월 1일 주식시장 주요공시",
+          "link": "https://www.catchnews.kr/news/articleView.html?idxno=131213"
+        },
+        {
+          "title": "[애프터마켓 리뷰] 젬백스, 3200억원 사업 재편 승부수",
+          "link": "https://n.news.naver.com/mnews/article/374/0000547098?sid=101"
+        }
+      ],
+      "momentum": {
+        "cell": "강세·과열",
+        "ret5": 58.3,
+        "ret20": 66.7,
+        "ret60": 37.8,
+        "from_high": -7.5,
+        "rsi": 82.1,
+        "above_ma60": true,
+        "aligned": false,
+        "ma60_rising": true
+      },
+      "sector": "기계·장비",
+      "recent_disclosures": [
+        {
+          "date": "20261201",
+          "title": "[기재정정]주요사항보고서(영업양도결정)",
+          "rcp_no": "20261201000085",
+          "category": "구조변경",
+          "tone": "neutral"
+        },
+        {
+          "date": "20261130",
+          "title": "주주명부폐쇄기간또는기준일설정",
+          "rcp_no": "20261130901159",
+          "category": "기타",
+          "tone": "neutral"
+        },
+        {
+          "date": "20261130",
+          "title": "주주총회소집결의",
+          "rcp_no": "20261130901136",
+          "category": "기타",
+          "tone": "neutral"
+        },
+        {
+          "date": "20261130",
+          "title": "주요사항보고서(영업양도결정)",
+          "rcp_no": "20261130001701",
+          "category": "구조변경",
+          "tone": "neutral"
+        },
+        {
+          "date": "20261130",
+          "title": "주권매매거래정지              (영업양수도)",
+          "rcp_no": "20261130901132",
+          "category": "위험",
+          "tone": "neg"
+        }
+      ],
+      "disclosure_summary": {
+        "tags": [
+          "위험",
+          "구조변경"
+        ],
+        "neg": [
+          "위험"
+        ],
+        "risk": true,
+        "text": "⚠️위험 · 구조변경"
+      },
+      "flow": {
+        "cell": "순매수 1일",
+        "asof": "2026-12-01",
+        "n_rows": 29,
+        "frgn_streak": 1,
+        "orgn_streak": -1,
+        "frgn_prior_sell": 1,
+        "frgn_sum5": 100560,
+        "orgn_sum5": 167092
+      },
+      "tags": {
+        "sector": "기계·장비",
+        "momentum": {
+          "cell": "강세·과열",
+          "ret5": 58.3,
+          "ret20": 66.7,
+          "ret60": 37.8,
+          "from_high": -7.5,
+          "rsi": 82.1
+        },
+        "disclosures": [
+          "위험",
+          "구조변경"
+        ],
+        "disc_risk": true,
+        "flow": {
+          "cell": "순매수 1일",
+          "asof": "2026-12-01",
+          "n_rows": 29,
+          "frgn_streak": 1,
+          "orgn_streak": -1,
+          "frgn_prior_sell": 1,
+          "frgn_sum5": 100560,
+          "orgn_sum5": 167092
+        }
+      }
+    },
+    {
+      "ts": "2026-12-02T12:29:29+09:00",
+      "rank_type": "buy",
+      "rank": 5,
+      "stock_code": "005930",
+      "stock_name": "삼성전자",
+      "foreign_net": 563000.0,
+      "inst_net": -249000.0,
+      "combined_net": 266000.0,
+      "tech": {
+        "정배열": false,
+        "거래량급증": false,
+        "20일모멘텀": false,
+        "RSI과열아님": true,
+        "변동성수축(VCP)": true,
+        "RSI값": 42.9
+      },
+      "transition": false,
+      "day_pct": 0.004658385093167627,
+      "volume_rank": 7,
+      "last_date": "20261202",
+      "last_close": 194100.0,
+      "valuation": {
+        "per": 29.57,
+        "pbr": 3.03,
+        "eps": 6564.0,
+        "bps": 63997.0
+      },
+      "market_risk_flags": [],
+      "fundamentals": null,
+      "score": null,
+      "passed": 2,
+      "total": 5,
+      "risky_disclosures": [],
+      "news": [
+        {
+          "title": "전남광주시·무안군, 군공항 이전 공동합의문 발표",
+          "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000088957"
+        },
+        {
+          "title": "포스코·대한제분·삼성전자까지…버핏이 투자했던 한국 기업은?",
+          "link": "https://n.news.naver.com/mnews/article/008/0005449563?sid=101"
+        },
+        {
+          "title": "반도체 수출 630억 달러 돌파···AI 메모리 호황에 한국 수출 성장 견...",
+          "link": "https://www.polinews.co.kr/news/articleView.html?idxno=749767"
+        }
+      ],
+      "momentum": {
+        "cell": "약세·급반등",
+        "ret5": 13.7,
+        "ret20": -11.0,
+        "ret60": -22.4,
+        "from_high": -32.6,
+        "rsi": 42.9,
+        "above_ma60": false,
+        "aligned": false,
+        "ma60_rising": false
+      },
+      "sector": "전기·전자",
+      "recent_disclosures": [
+        {
+          "date": "20261202",
+          "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "rcp_no": "20261202000059",
+          "category": "기타",
+          "tone": "neutral"
+        },
+        {
+          "date": "20261202",
+          "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "rcp_no": "20261202000050",
+          "category": "기타",
+          "tone": "neutral"
+        },
+        {
+          "date": "20261202",
+          "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "rcp_no": "20261202000003",
+          "category": "기타",
+          "tone": "neutral"
+        },
+        {
+          "date": "20261202",
+          "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "rcp_no": "20261201000441",
+          "category": "기타",
+          "tone": "neutral"
+        },
+        {
+          "date": "20261201",
+          "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "rcp_no": "20261201000371",
+          "category": "기타",
+          "tone": "neutral"
+        },
+        {
+          "date": "20261201",
+          "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "rcp_no": "20261201000315",
+          "category": "기타",
+          "tone": "neutral"
+        },
+        {
+          "date": "20261201",
+          "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "rcp_no": "20261201000261",
+          "category": "기타",
+          "tone": "neutral"
+        },
+        {
+          "date": "20261201",
+          "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "rcp_no": "20261201000190",
+          "category": "기타",
+          "tone": "neutral"
+        },
+        {
+          "date": "20261201",
+          "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "rcp_no": "20261201000168",
+          "category": "기타",
+          "tone": "neutral"
+        },
+        {
+          "date": "20261201",
+          "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "rcp_no": "20261201000148",
+          "category": "기타",
+          "tone": "neutral"
+        }
+      ],
+      "disclosure_summary": {
+        "tags": [],
+        "neg": [],
+        "risk": false,
+        "text": "—"
+      },
+      "flow": {
+        "cell": "연속 순매수",
+        "asof": "2026-12-01",
+        "n_rows": 29,
+        "frgn_streak": 3,
+        "orgn_streak": -2,
+        "frgn_prior_sell": 2,
+        "frgn_sum5": 4462515,
+        "orgn_sum5": 136122
+      },
+      "tags": {
+        "sector": "전기·전자",
+        "momentum": {
+          "cell": "약세·급반등",
+          "ret5": 13.7,
+          "ret20": -11.0,
+          "ret60": -22.4,
+          "from_high": -32.6,
+          "rsi": 42.9
+        },
+        "disclosures": [],
+        "disc_risk": false,
+        "flow": {
+          "cell": "연속 순매수",
+          "asof": "2026-12-01",
+          "n_rows": 29,
+          "frgn_streak": 3,
+          "orgn_streak": -2,
+          "frgn_prior_sell": 2,
+          "frgn_sum5": 4462515,
+          "orgn_sum5": 136122
+        }
+      }
+    },
+    {
+      "ts": "2026-12-02T12:29:29+09:00",
+      "rank_type": "buy",
+      "rank": 8,
+      "stock_code": "028670",
+      "stock_name": "팬오션",
+      "foreign_net": 167000.0,
+      "inst_net": -2000.0,
+      "combined_net": 207000.0,
+      "tech": {
+        "정배열": false,
+        "거래량급증": false,
+        "20일모멘텀": false,
+        "RSI과열아님": true,
+        "변동성수축(VCP)": true,
+        "RSI값": 60.1
+      },
+      "transition": false,
+      "day_pct": 0.01734104046242768,
+      "volume_rank": null,
+      "last_date": "20261202",
+      "last_close": 5280.0,
+      "valuation": {
+        "per": 9.36,
+        "pbr": 0.49,
+        "eps": 564.0,
+        "bps": 10707.0
+      },
+      "market_risk_flags": [],
+      "fundamentals": null,
+      "score": null,
+      "passed": 2,
+      "total": 5,
+      "risky_disclosures": [],
+      "news": [
+        {
+          "title": "팬오션, 하림 편입 11년 만에 곡물사업 1.7조…새 성장축 부상",
+          "link": "https://www.newsway.co.kr/news/view?ud=2026112614061198470"
+        },
+        {
+          "title": "[Invest]찬바람 부는 PEF 회수 시장…올해 매각 한 건도 못한 곳 즐비",
+          "link": "https://www.investchosun.com/site/data/html_dir/2026/12/01/2026120180212.html"
+        },
+        {
+          "title": "운임 하나에 울고 웃던 HMM…벌크가 ‘두 번째 엔진’ 됐다",
+          "link": "https://www.ceoscoredaily.com/page/view/2026120110252825707"
+        }
+      ],
+      "momentum": {
+        "cell": "약세·급반등",
+        "ret5": 9.2,
+        "ret20": -6.2,
+        "ret60": -11.1,
+        "from_high": -32.6,
+        "rsi": 60.1,
+        "above_ma60": false,
+        "aligned": false,
+        "ma60_rising": false
+      },
+      "sector": "운송·창고",
+      "recent_disclosures": [
+        {
+          "date": "20261127",
+          "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+          "rcp_no": "20261127000248",
+          "category": "기타",
+          "tone": "neutral"
+        }
+      ],
+      "disclosure_summary": {
+        "tags": [],
+        "neg": [],
+        "risk": false,
+        "text": "—"
+      },
+      "flow": {
+        "cell": "연속 순매수",
+        "asof": "2026-12-01",
+        "n_rows": 29,
+        "frgn_streak": 6,
+        "orgn_streak": -16,
+        "frgn_prior_sell": 1,
+        "frgn_sum5": 2181556,
+        "orgn_sum5": -1367109
+      },
+      "tags": {
+        "sector": "운송·창고",
+        "momentum": {
+          "cell": "약세·급반등",
+          "ret5": 9.2,
+          "ret20": -6.2,
+          "ret60": -11.1,
+          "from_high": -32.6,
+          "rsi": 60.1
+        },
+        "disclosures": [],
+        "disc_risk": false,
+        "flow": {
+          "cell": "연속 순매수",
+          "asof": "2026-12-01",
+          "n_rows": 29,
+          "frgn_streak": 6,
+          "orgn_streak": -16,
+          "frgn_prior_sell": 1,
+          "frgn_sum5": 2181556,
+          "orgn_sum5": -1367109
+        }
+      }
+    },
+    {
+      "ts": "2026-12-02T12:29:29+09:00",
+      "rank_type": "buy",
+      "rank": 10,
+      "stock_code": "356680",
+      "stock_name": "엑스게이트",
+      "foreign_net": 115000.0,
+      "inst_net": 37000.0,
+      "combined_net": 162000.0,
+      "tech": {
+        "정배열": false,
+        "거래량급증": true,
+        "20일모멘텀": true,
+        "RSI과열아님": false,
+        "변동성수축(VCP)": false,
+        "RSI값": 75.3
+      },
+      "transition": false,
+      "day_pct": -0.0035842293906810374,
+      "volume_rank": null,
+      "last_date": "20261202",
+      "last_close": 19460.0,
+      "valuation": {
+        "per": 139.0,
+        "pbr": 12.5,
+        "eps": 140.0,
+        "bps": 1557.0
+      },
+      "market_risk_flags": [],
+      "fundamentals": null,
+      "score": null,
+      "passed": 2,
+      "total": 5,
+      "risky_disclosures": [],
+      "news": [
+        {
+          "title": "“함께 보는 영화, 함께 여는 세상”… 24개 기업이 마련한 장애인 170명...",
+          "link": "https://n.news.naver.com/mnews/article/016/0002731328?sid=101"
+        },
+        {
+          "title": "미국 AI주 다시 달아올랐다…솔트룩스·코난테크놀로지 주목받는 이유는...",
+          "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510263"
+        },
+        {
+          "title": "엑스게이트 1일 5.28% 상승…종가 1만9530원",
+          "link": "https://www.vegannews.co.kr/news/article.html?no=414783"
+        }
+      ],
+      "momentum": {
+        "cell": "강세·과열",
+        "ret5": 47.1,
+        "ret20": 40.3,
+        "ret60": 80.9,
+        "from_high": -12.7,
+        "rsi": 75.3,
+        "above_ma60": true,
+        "aligned": false,
+        "ma60_rising": true
+      },
+      "sector": "IT 서비스",
+      "recent_disclosures": [
+        {
+          "date": "20261127",
+          "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+          "rcp_no": "20261127001843",
+          "category": "기타",
+          "tone": "neutral"
+        },
+        {
+          "date": "20261127",
+          "title": "주식등의대량보유상황보고서(일반)",
+          "rcp_no": "20261127001826",
+          "category": "기타",
+          "tone": "neutral"
+        }
+      ],
+      "disclosure_summary": {
+        "tags": [],
+        "neg": [],
+        "risk": false,
+        "text": "—"
+      },
+      "flow": {
+        "cell": "순매수 1일",
+        "asof": "2026-12-01",
+        "n_rows": 29,
+        "frgn_streak": 1,
+        "orgn_streak": 2,
+        "frgn_prior_sell": 1,
+        "frgn_sum5": -19115,
+        "orgn_sum5": 521462
+      },
+      "tags": {
+        "sector": "IT 서비스",
+        "momentum": {
+          "cell": "강세·과열",
+          "ret5": 47.1,
+          "ret20": 40.3,
+          "ret60": 80.9,
+          "from_high": -12.7,
+          "rsi": 75.3
+        },
+        "disclosures": [],
+        "disc_risk": false,
+        "flow": {
+          "cell": "순매수 1일",
+          "asof": "2026-12-01",
+          "n_rows": 29,
+          "frgn_streak": 1,
+          "orgn_streak": 2,
+          "frgn_prior_sell": 1,
+          "frgn_sum5": -19115,
+          "orgn_sum5": 521462
+        }
+      }
+    },
+    {
+      "ts": "2026-12-02T12:29:29+09:00",
+      "rank_type": "buy",
+      "rank": 9,
+      "stock_code": "001250",
+      "stock_name": "GS글로벌",
+      "foreign_net": 182000.0,
+      "inst_net": 0.0,
+      "combined_net": 191000.0,
+      "tech": {
+        "정배열": false,
+        "거래량급증": false,
+        "20일모멘텀": false,
+        "RSI과열아님": true,
+        "변동성수축(VCP)": false,
+        "RSI값": 48.1
+      },
+      "transition": false,
+      "day_pct": 0.013133208255159401,
+      "volume_rank": null,
+      "last_date": "20261202",
+      "last_close": 2700.0,
+      "valuation": {
+        "per": 11.2,
+        "pbr": 0.41,
+        "eps": 241.0,
+        "bps": 6576.0
+      },
+      "market_risk_flags": [],
+      "fundamentals": null,
+      "score": null,
+      "passed": 1,
+      "total": 5,
+      "risky_disclosures": [],
+      "news": [
+        {
+          "title": "허서홍 GS리테일 대표이사·이태형 GS 부사장 나란히 사장 승진",
+          "link": "https://www.klnews.co.kr/news/articleView.html?idxno=323832"
+        },
+        {
+          "title": "앤트로픽, GS 동해 AI센터 품을까…글로벌 빅테크 합류 기대",
+          "link": "https://www.moneystorm.kr/news/articleView.html?idxno=9057"
+        },
+        {
+          "title": "[박정식의 국내 주식시황] 美 반도체 다시 달린다…코스피·코스닥 추가...",
+          "link": "https://www.newsquest.co.kr/news/articleView.html?idxno=306182"
+        }
+      ],
+      "momentum": {
+        "cell": "약세·급반등",
+        "ret5": 10.4,
+        "ret20": 0.0,
+        "ret60": 2.5,
+        "from_high": -19.0,
+        "rsi": 48.1,
+        "above_ma60": false,
+        "aligned": false,
+        "ma60_rising": false
+      },
+      "sector": "유통",
+      "recent_disclosures": [
+        {
+          "date": "20261202",
+          "title": "주주명부폐쇄기간또는기준일설정",
+          "rcp_no": "20261202800088",
+          "category": "기타",
+          "tone": "neutral"
+        },
+        {
+          "date": "20261127",
+          "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
+          "rcp_no": "20261127001839",
+          "category": "기타",
+          "tone": "neutral"
+        }
+      ],
+      "disclosure_summary": {
+        "tags": [],
+        "neg": [],
+        "risk": false,
+        "text": "—"
+      },
+      "flow": {
+        "cell": "순매도·보합",
+        "asof": "2026-12-01",
+        "n_rows": 29,
+        "frgn_streak": -1,
+        "orgn_streak": 21,
+        "frgn_prior_sell": 0,
+        "frgn_sum5": -152139,
+        "orgn_sum5": 286263
+      },
+      "tags": {
+        "sector": "유통",
+        "momentum": {
+          "cell": "약세·급반등",
+          "ret5": 10.4,
+          "ret20": 0.0,
+          "ret60": 2.5,
+          "from_high": -19.0,
+          "rsi": 48.1
+        },
+        "disclosures": [],
+        "disc_risk": false,
+        "flow": {
+          "cell": "순매도·보합",
+          "asof": "2026-12-01",
+          "n_rows": 29,
+          "frgn_streak": -1,
+          "orgn_streak": 21,
+          "frgn_prior_sell": 0,
+          "frgn_sum5": -152139,
+          "orgn_sum5": 286263
+        }
+      }
+    }
+  ],
+  "sell_top10": [
+    {
+      "ts": "2026-12-02T12:29:30+09:00",
+      "rank_type": "sell",
+      "rank": 1,
+      "stock_code": "006340",
+      "stock_name": "대원전선",
+      "foreign_net": -1764000.0,
+      "inst_net": 29000.0,
+      "combined_net": -1793000.0
+    },
+    {
+      "ts": "2026-12-02T12:29:30+09:00",
+      "rank_type": "sell",
+      "rank": 2,
+      "stock_code": "010140",
+      "stock_name": "삼성중공업",
+      "foreign_net": -842000.0,
+      "inst_net": 82000.0,
+      "combined_net": -743000.0
+    },
+    {
+      "ts": "2026-12-02T12:29:30+09:00",
+      "rank_type": "sell",
+      "rank": 3,
+      "stock_code": "032350",
+      "stock_name": "롯데관광개발",
+      "foreign_net": -215000.0,
+      "inst_net": -154000.0,
+      "combined_net": -499000.0
+    },
+    {
+      "ts": "2026-12-02T12:29:30+09:00",
+      "rank_type": "sell",
+      "rank": 4,
+      "stock_code": "027360",
+      "stock_name": "아주IB투자",
+      "foreign_net": -475000.0,
+      "inst_net": 0.0,
+      "combined_net": -475000.0
+    },
+    {
+      "ts": "2026-12-02T12:29:30+09:00",
+      "rank_type": "sell",
+      "rank": 5,
+      "stock_code": "012030",
+      "stock_name": "DB",
+      "foreign_net": -237000.0,
+      "inst_net": 28000.0,
+      "combined_net": -425000.0
+    },
+    {
+      "ts": "2026-12-02T12:29:30+09:00",
+      "rank_type": "sell",
+      "rank": 6,
+      "stock_code": "125020",
+      "stock_name": "티씨머티리얼즈",
+      "foreign_net": -374000.0,
+      "inst_net": -18000.0,
+      "combined_net": -401000.0
+    },
+    {
+      "ts": "2026-12-02T12:29:30+09:00",
+      "rank_type": "sell",
+      "rank": 7,
+      "stock_code": "066970",
+      "stock_name": "엘앤에프",
+      "foreign_net": -334000.0,
+      "inst_net": -45000.0,
+      "combined_net": -382000.0
+    },
+    {
+      "ts": "2026-12-02T12:29:30+09:00",
+      "rank_type": "sell",
+      "rank": 8,
+      "stock_code": "012200",
+      "stock_name": "계양전기",
+      "foreign_net": -310000.0,
+      "inst_net": 0.0,
+      "combined_net": -314000.0
+    },
+    {
+      "ts": "2026-12-02T12:29:30+09:00",
+      "rank_type": "sell",
+      "rank": 9,
+      "stock_code": "032790",
+      "stock_name": "엠젠솔루션",
+      "foreign_net": -292000.0,
+      "inst_net": 0.0,
+      "combined_net": -312000.0
+    },
+    {
+      "ts": "2026-12-02T12:29:30+09:00",
+      "rank_type": "sell",
+      "rank": 10,
+      "stock_code": "010170",
+      "stock_name": "대한광통신",
+      "foreign_net": -222000.0,
+      "inst_net": 4000.0,
+      "combined_net": -294000.0
+    }
+  ],
   "volume_rank_ok": true,
   "volume_top": [
     {
       "rank": 1,
-      "stock_code": "203650",
-      "stock_name": "드림시큐리티"
-    },
-    {
-      "rank": 2,
-      "stock_code": "005930",
-      "stock_name": "삼성전자"
-    },
-    {
-      "rank": 3,
       "stock_code": "069540",
       "stock_name": "빛과전자"
     },
     {
+      "rank": 2,
+      "stock_code": "006340",
+      "stock_name": "대원전선"
+    },
+    {
+      "rank": 3,
+      "stock_code": "070300",
+      "stock_name": "퀀텀레일"
+    },
+    {
       "rank": 4,
-      "stock_code": "0175C0",
-      "stock_name": "유캐스트"
+      "stock_code": "012200",
+      "stock_name": "계양전기"
     },
     {
       "rank": 5,
-      "stock_code": "138360",
-      "stock_name": "앤로보틱스"
+      "stock_code": "271160",
+      "stock_name": "하나에어로"
     },
     {
       "rank": 6,
-      "stock_code": "356680",
-      "stock_name": "엑스게이트"
+      "stock_code": "104620",
+      "stock_name": "노랑풍선"
     },
     {
       "rank": 7,
-      "stock_code": "012860",
-      "stock_name": "모베이스전자"
+      "stock_code": "005930",
+      "stock_name": "삼성전자"
     },
     {
       "rank": 8,
-      "stock_code": "158430",
-      "stock_name": "아톤"
+      "stock_code": "024840",
+      "stock_name": "KBI메탈"
+    },
+    {
+      "rank": 9,
+      "stock_code": "018880",
+      "stock_name": "한온시스템"
     }
   ],
   "value_overlap": [],
   "flow_diag": {
-    "ok": 0,
+    "ok": 10,
     "fail": 0,
-    "rows_min": null,
-    "rows_max": null
+    "rows_min": 30,
+    "rows_max": 30
   }
 }
