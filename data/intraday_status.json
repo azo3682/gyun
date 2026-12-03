@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T13:08:12+09:00",
+  "checked_at": "2026-12-03T14:38:58+09:00",
   "kept": [],
   "excluded": [
     {
@@ -11,14 +11,14 @@
         "20일모멘텀": true,
         "RSI과열아님": true,
         "변동성수축(VCP)": false,
-        "RSI값": 55.6
+        "RSI값": 57.2
       },
       "transition": false,
       "passed": 2,
       "total": 5,
       "risky_disclosures": [],
-      "current_price": 3805.0,
-      "day_pct": 2.98,
+      "current_price": 3865.0,
+      "day_pct": 4.6,
       "reason": "순매수 상위 10에서 이탈"
     },
     {
@@ -30,18 +30,36 @@
         "20일모멘텀": true,
         "RSI과열아님": false,
         "변동성수축(VCP)": false,
-        "RSI값": 74.7
+        "RSI값": 74.3
       },
       "transition": false,
       "passed": 1,
       "total": 5,
       "risky_disclosures": [],
-      "current_price": 3690.0,
-      "day_pct": 0.54,
+      "current_price": 3675.0,
+      "day_pct": 0.14,
       "reason": "전환신호 소멸"
     }
   ],
   "new_candidates": [
+    {
+      "stock_code": "006360",
+      "stock_name": "GS건설",
+      "tech": {
+        "정배열": false,
+        "거래량급증": true,
+        "20일모멘텀": true,
+        "RSI과열아님": true,
+        "변동성수축(VCP)": true,
+        "RSI값": 52.4
+      },
+      "transition": true,
+      "passed": 4,
+      "total": 5,
+      "risky_disclosures": [],
+      "current_price": 31950.0,
+      "day_pct": 9.61
+    },
     {
       "stock_code": "006340",
       "stock_name": "대원전선",
@@ -51,14 +69,32 @@
         "20일모멘텀": true,
         "RSI과열아님": false,
         "변동성수축(VCP)": false,
-        "RSI값": 71.2
+        "RSI값": 71.5
       },
       "transition": true,
       "passed": 2,
       "total": 5,
       "risky_disclosures": [],
-      "current_price": 11680.0,
-      "day_pct": 5.99
+      "current_price": 11770.0,
+      "day_pct": 6.81
+    },
+    {
+      "stock_code": "064400",
+      "stock_name": "LG씨엔에스",
+      "tech": {
+        "정배열": true,
+        "거래량급증": true,
+        "20일모멘텀": true,
+        "RSI과열아님": true,
+        "변동성수축(VCP)": false,
+        "RSI값": 59.7
+      },
+      "transition": true,
+      "passed": 4,
+      "total": 5,
+      "risky_disclosures": [],
+      "current_price": 87400.0,
+      "day_pct": 16.07
     }
   ]
 }
