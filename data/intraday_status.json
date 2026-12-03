@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T07:41:50+09:00",
+  "checked_at": "2026-12-03T09:49:52+09:00",
   "kept": [],
   "excluded": [
     {
@@ -11,14 +11,14 @@
         "20일모멘텀": true,
         "RSI과열아님": true,
         "변동성수축(VCP)": false,
-        "RSI값": 53.5
+        "RSI값": 55.7
       },
       "transition": false,
       "passed": 2,
       "total": 5,
       "risky_disclosures": [],
-      "current_price": 3695.0,
-      "day_pct": 0.0,
+      "current_price": 3785.0,
+      "day_pct": 2.44,
       "reason": "순매수 상위 10에서 이탈"
     },
     {
@@ -30,16 +30,71 @@
         "20일모멘텀": true,
         "RSI과열아님": false,
         "변동성수축(VCP)": false,
-        "RSI값": 74.2
+        "RSI값": 73.6
       },
       "transition": false,
       "passed": 1,
       "total": 5,
       "risky_disclosures": [],
-      "current_price": 3670.0,
-      "day_pct": 0.0,
+      "current_price": 3665.0,
+      "day_pct": -0.14,
       "reason": "순매수 상위 10에서 이탈"
     }
   ],
-  "new_candidates": []
+  "new_candidates": [
+    {
+      "stock_code": "250060",
+      "stock_name": "모비스",
+      "tech": {
+        "정배열": false,
+        "거래량급증": true,
+        "20일모멘텀": true,
+        "RSI과열아님": true,
+        "변동성수축(VCP)": false,
+        "RSI값": 69.9
+      },
+      "transition": true,
+      "passed": 3,
+      "total": 5,
+      "risky_disclosures": [],
+      "current_price": 3270.0,
+      "day_pct": 1.71
+    },
+    {
+      "stock_code": "006340",
+      "stock_name": "대원전선",
+      "tech": {
+        "정배열": false,
+        "거래량급증": true,
+        "20일모멘텀": true,
+        "RSI과열아님": false,
+        "변동성수축(VCP)": false,
+        "RSI값": 71.4
+      },
+      "transition": true,
+      "passed": 2,
+      "total": 5,
+      "risky_disclosures": [],
+      "current_price": 11760.0,
+      "day_pct": 6.72
+    },
+    {
+      "stock_code": "024840",
+      "stock_name": "KBI메탈",
+      "tech": {
+        "정배열": false,
+        "거래량급증": true,
+        "20일모멘텀": true,
+        "RSI과열아님": true,
+        "변동성수축(VCP)": false,
+        "RSI값": 58.7
+      },
+      "transition": true,
+      "passed": 3,
+      "total": 5,
+      "risky_disclosures": [],
+      "current_price": 5160.0,
+      "day_pct": 1.38
+    }
+  ]
 }
