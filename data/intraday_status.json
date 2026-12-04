@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T14:29:18+09:00",
+  "checked_at": "2026-12-04T15:24:24+09:00",
   "kept": [],
   "excluded": [
     {
@@ -7,18 +7,18 @@
       "stock_name": "GS건설",
       "tech": {
         "정배열": false,
-        "거래량급증": false,
+        "거래량급증": true,
         "20일모멘텀": true,
         "RSI과열아님": true,
         "변동성수축(VCP)": true,
-        "RSI값": 50.3
+        "RSI값": 49.7
       },
       "transition": false,
-      "passed": 3,
+      "passed": 4,
       "total": 5,
       "risky_disclosures": [],
-      "current_price": 31200.0,
-      "day_pct": -1.73,
+      "current_price": 31100.0,
+      "day_pct": -2.05,
       "reason": "전환신호 소멸"
     },
     {
@@ -30,14 +30,14 @@
         "20일모멘텀": true,
         "RSI과열아님": true,
         "변동성수축(VCP)": false,
-        "RSI값": 57.0
+        "RSI값": 57.4
       },
       "transition": false,
       "passed": 4,
       "total": 5,
       "risky_disclosures": [],
-      "current_price": 84600.0,
-      "day_pct": -6.83,
+      "current_price": 85000.0,
+      "day_pct": -6.39,
       "reason": "순매수 상위 10에서 이탈"
     },
     {
@@ -49,35 +49,16 @@
         "20일모멘텀": true,
         "RSI과열아님": true,
         "변동성수축(VCP)": false,
-        "RSI값": 65.1
+        "RSI값": 64.3
       },
       "transition": false,
       "passed": 2,
       "total": 5,
       "risky_disclosures": [],
-      "current_price": 10650.0,
-      "day_pct": -8.82,
+      "current_price": 10540.0,
+      "day_pct": -9.76,
       "reason": "순매수 상위 10에서 이탈"
     }
   ],
-  "new_candidates": [
-    {
-      "stock_code": "253590",
-      "stock_name": "네오셈",
-      "tech": {
-        "정배열": false,
-        "거래량급증": true,
-        "20일모멘텀": true,
-        "RSI과열아님": true,
-        "변동성수축(VCP)": false,
-        "RSI값": 45.7
-      },
-      "transition": true,
-      "passed": 3,
-      "total": 5,
-      "risky_disclosures": [],
-      "current_price": 13040.0,
-      "day_pct": 1.32
-    }
-  ]
+  "new_candidates": []
 }
