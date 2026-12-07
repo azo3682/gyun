@@ -1,11 +1,14 @@
 {
  "meta": {
-  "generated_at": "2026-12-07 21:01",
-  "phase": "장 마감 후 — 오늘 가격 확정 (일별 수급은 증권사 제공 시점에 따라 아직 어제까지일 수 있음)",
-  "notes": [],
+  "generated_at": "2026-12-08 01:10",
+  "phase": "장 시작 전 — 전일 마감 기준 데이터 (공휴일이면 직전 거래일)",
+  "notes": [
+   "실행 시간 상한(480초)에 도달해 1개 종목은 제외",
+   "조회 실패로 제외한 종목: GS건설"
+  ],
   "counts": {
    "universe": 14,
-   "ok": 14
+   "ok": 13
   }
  },
  "stocks": [
@@ -374,10 +377,10 @@
     "volume_surge": false,
     "momentum_20d": true,
     "vcp": true,
-    "bb_upper": 15347.058379753043,
+    "bb_upper": 15347.058379753045,
     "bb_mid": 13725.5,
-    "bb_lower": 12103.941620246957,
-    "to_upper_pct": 0.7024828067784927,
+    "bb_lower": 12103.941620246955,
+    "to_upper_pct": 0.7024828067785149,
     "vs_mid_pct": 11.034206404138281
    },
    "structure": {
@@ -535,10 +538,10 @@
     "volume_surge": true,
     "momentum_20d": true,
     "vcp": false,
-    "bb_upper": 8723.212847369616,
+    "bb_upper": 8723.212847369618,
     "bb_mid": 5997.5,
-    "bb_lower": 3271.7871526303843,
-    "to_upper_pct": -20.26313667852271,
+    "bb_lower": 3271.787152630382,
+    "to_upper_pct": -20.263136678522685,
     "vs_mid_pct": 82.40933722384327
    },
    "structure": {
@@ -695,10 +698,10 @@
     "volume_surge": true,
     "momentum_20d": true,
     "vcp": false,
-    "bb_upper": 9106.072811511089,
+    "bb_upper": 9106.0728115111,
     "bb_mid": 7939.0,
-    "bb_lower": 6771.927188488912,
-    "to_upper_pct": -4.648452235485978,
+    "bb_lower": 6771.9271884889,
+    "to_upper_pct": -4.648452235485867,
     "vs_mid_pct": 20.292228240332545
    },
    "structure": {
@@ -788,22 +791,7 @@
      "aligned": true,
      "ma60_rising": true
     },
-    "recent_disclosures": [
-     {
-      "date": "20261207",
-      "title": "주식등의대량보유상황보고서(일반)",
-      "rcp_no": "20261207000426",
-      "category": "기타",
-      "tone": "neutral"
-     },
-     {
-      "date": "20261201",
-      "title": "주식등의대량보유상황보고서(일반)",
-      "rcp_no": "20261201000358",
-      "category": "기타",
-      "tone": "neutral"
-     }
-    ],
+    "recent_disclosures": [],
     "disclosure_summary": {
      "tags": [],
      "neg": [],
@@ -1039,10 +1027,10 @@
     "volume_surge": true,
     "momentum_20d": true,
     "vcp": false,
-    "bb_upper": 2657.546010846033,
+    "bb_upper": 2657.5460108460325,
     "bb_mid": 2396.0,
-    "bb_lower": 2134.453989153967,
-    "to_upper_pct": -0.6524855758492376,
+    "bb_lower": 2134.4539891539675,
+    "to_upper_pct": -0.6524855758492487,
     "vs_mid_pct": 11.644407345575969
    },
    "structure": {
@@ -1201,10 +1189,10 @@
     "volume_surge": true,
     "momentum_20d": false,
     "vcp": false,
-    "bb_upper": 845.2081103239716,
+    "bb_upper": 845.2081103239484,
     "bb_mid": 747.7,
-    "bb_lower": 650.1918896760285,
-    "to_upper_pct": 27.09896395849196,
+    "bb_lower": 650.1918896760517,
+    "to_upper_pct": 27.098963958488476,
     "vs_mid_pct": -11.060585796442425
    },
    "structure": {
@@ -1477,22 +1465,7 @@
      "aligned": true,
      "ma60_rising": false
     },
-    "recent_disclosures": [
-     {
-      "date": "20261130",
-      "title": "중대재해발생",
-      "rcp_no": "20261130800704",
-      "category": "기타",
-      "tone": "neutral"
-     },
-     {
-      "date": "20261130",
-      "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-      "rcp_no": "20261130000418",
-      "category": "기타",
-      "tone": "neutral"
-     }
-    ],
+    "recent_disclosures": [],
     "disclosure_summary": {
      "tags": [],
      "neg": [],
@@ -1559,10 +1532,10 @@
     "volume_surge": false,
     "momentum_20d": true,
     "vcp": true,
-    "bb_upper": 32759.09086100258,
+    "bb_upper": 32759.090861002638,
     "bb_mid": 31317.5,
-    "bb_lower": 29875.90913899742,
-    "to_upper_pct": 1.736307021747141,
+    "bb_lower": 29875.909138997362,
+    "to_upper_pct": 1.7363070217473187,
     "vs_mid_pct": 2.8179133072563367
    },
    "structure": {
@@ -1850,22 +1823,12 @@
      "aligned": false,
      "ma60_rising": true
     },
-    "recent_disclosures": [
-     {
-      "date": "20261130",
-      "title": "[기재정정]단일판매ㆍ공급계약체결(자율공시)",
-      "rcp_no": "20261130901133",
-      "category": "수주·공급계약",
-      "tone": "pos"
-     }
-    ],
+    "recent_disclosures": [],
     "disclosure_summary": {
-     "tags": [
-      "수주·공급계약"
-     ],
+     "tags": [],
      "neg": [],
      "risk": false,
-     "text": "수주·공급계약"
+     "text": "—"
     }
    },
    "scores": {
@@ -2147,10 +2110,10 @@
     "volume_surge": true,
     "momentum_20d": true,
     "vcp": false,
-    "bb_upper": 89932.78797969778,
+    "bb_upper": 89932.78797969781,
     "bb_mid": 75615.0,
-    "bb_lower": 61297.21202030221,
-    "to_upper_pct": 3.609202741587314,
+    "bb_lower": 61297.2120203022,
+    "to_upper_pct": 3.6092027415873362,
     "vs_mid_pct": 14.792038616676596
    },
    "structure": {
@@ -2254,13 +2217,6 @@
       "rcp_no": "20261203000175",
       "category": "기타",
       "tone": "neutral"
-     },
-     {
-      "date": "20261130",
-      "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-      "rcp_no": "20261130000468",
-      "category": "기타",
-      "tone": "neutral"
      }
     ],
     "disclosure_summary": {
@@ -2282,211 +2238,6 @@
       "수급": 0,
       "신호": 20,
       "추세": 20,
-      "가격부담": 20,
-      "재무": null
-     },
-     "penalties": {
-      "등락": 0,
-      "RSI": 0,
-      "볼린저": 0
-     },
-     "notes": [
-      "재무 데이터가 비어 있어 재무 항목을 점수에서 제외 (80점 만점)"
-     ]
-    }
-   },
-   "data_issues": [
-    "재무비율 조회 실패"
-   ]
-  },
-  {
-   "code": "006360",
-   "name": "GS건설",
-   "sources": [
-    "신호 추적(2026-12-03 전환신호)"
-   ],
-   "ranking": {
-    "buy_rank": null,
-    "foreign_net": null,
-    "inst_net": null,
-    "volume_rank": null
-   },
-   "price": {
-    "current": 32650.0,
-    "change_pct": 4.98,
-    "per": 29.87,
-    "pbr": 0.58,
-    "eps": 1093.0,
-    "bps": 56462.0,
-    "mktcap_eok": 27942.0,
-    "w52_high": 44850.0,
-    "w52_low": 18220.0
-   },
-   "risk_flags": [],
-   "technical": {
-    "transition": false,
-    "trend": "하락추세 속 단기 반등 시도",
-    "rsi": 56.2,
-    "aligned": false,
-    "volume_surge": false,
-    "momentum_20d": true,
-    "vcp": true,
-    "bb_upper": 34081.418310597364,
-    "bb_mid": 29262.5,
-    "bb_lower": 24443.58168940264,
-    "to_upper_pct": 4.384129588353347,
-    "vs_mid_pct": 11.576249466040146
-   },
-   "structure": {
-    "session_date": "2026-12-07",
-    "prev_close": 31100.0,
-    "prev_high": 33450.0,
-    "open": 32050.0,
-    "high": 33600.0,
-    "low": 31450.0,
-    "gap_pct": 3.0546623794212246,
-    "range_pos_pct": 55.81395348837209,
-    "vs_prev_high_pct": -2.391629297458897,
-    "vwap": 32579.18,
-    "vs_vwap_pct": 0.21737809238906447,
-    "high20": 33600.0,
-    "low20": 23800.0,
-    "from_high20_pct": -2.8273809523809534,
-    "from_low20_pct": 37.18487394957983
-   },
-   "volume": {
-    "today": 1476879.0,
-    "prev_day": 2093133.0,
-    "vs_prev_pct": 70.56,
-    "avg5": 1856166.4,
-    "avg20": 1283299.8,
-    "vs_avg20_x": 1.150844876621971
-   },
-   "financial": null,
-   "flow": {
-    "daily_asof": "2026-12-07",
-    "streak": {
-     "외국인": -1,
-     "기관": 3,
-     "개인": -5
-    },
-    "sum5": {
-     "외국인": 940037,
-     "기관": 585810,
-     "개인": -1497399
-    },
-    "estimate": [
-     {
-      "time": "09:30",
-      "frgn": 49000,
-      "orgn": 0,
-      "slot": "1"
-     },
-     {
-      "time": "10:00",
-      "frgn": 48000,
-      "orgn": 9000,
-      "slot": "2"
-     },
-     {
-      "time": "11:20",
-      "frgn": 69000,
-      "orgn": 23000,
-      "slot": "3"
-     },
-     {
-      "time": "13:20",
-      "frgn": 41000,
-      "orgn": 59000,
-      "slot": "4"
-     },
-     {
-      "time": "14:30",
-      "frgn": 34000,
-      "orgn": 65000,
-      "slot": "5"
-     }
-    ],
-    "daily_ok": true,
-    "estimate_ok": true
-   },
-   "disclosures": [],
-   "context": {
-    "sector": "건설",
-    "momentum": {
-     "cell": "약세·급반등",
-     "ret5": 17.4,
-     "ret20": 7.8,
-     "ret60": -7.4,
-     "from_high": -17.0,
-     "rsi": 56.2,
-     "above_ma60": true,
-     "aligned": false,
-     "ma60_rising": false
-    },
-    "recent_disclosures": [
-     {
-      "date": "20261207",
-      "title": "주식등의대량보유상황보고서(일반)",
-      "rcp_no": "20261207000325",
-      "category": "기타",
-      "tone": "neutral"
-     },
-     {
-      "date": "20261207",
-      "title": "투자판단관련주요경영사항",
-      "rcp_no": "20261207800415",
-      "category": "기타",
-      "tone": "neutral"
-     },
-     {
-      "date": "20261207",
-      "title": "투자판단관련주요경영사항",
-      "rcp_no": "20261207800318",
-      "category": "기타",
-      "tone": "neutral"
-     },
-     {
-      "date": "20261207",
-      "title": "투자판단관련주요경영사항",
-      "rcp_no": "20261207800311",
-      "category": "기타",
-      "tone": "neutral"
-     },
-     {
-      "date": "20261130",
-      "title": "단일판매ㆍ공급계약체결",
-      "rcp_no": "20261130800436",
-      "category": "수주·공급계약",
-      "tone": "pos"
-     },
-     {
-      "date": "20261130",
-      "title": "대규모기업집단현황공시[분기별공시(개별회사용)]",
-      "rcp_no": "20261130000825",
-      "category": "기타",
-      "tone": "neutral"
-     }
-    ],
-    "disclosure_summary": {
-     "tags": [
-      "수주·공급계약"
-     ],
-     "neg": [],
-     "risk": false,
-     "text": "수주·공급계약"
-    }
-   },
-   "scores": {
-    "app_composite": null,
-    "app_notes": [],
-    "swing_check": {
-     "total": 20,
-     "max": 80,
-     "parts": {
-      "수급": 0,
-      "신호": 0,
-      "추세": 0,
       "가격부담": 20,
       "재무": null
      },
