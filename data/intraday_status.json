@@ -1,63 +1,61 @@
 {
-  "checked_at": "2026-12-08T02:32:01+09:00",
+  "checked_at": "2026-12-08T20:17:37+09:00",
   "kept": [],
-  "excluded": [
-    {
-      "stock_code": "253590",
-      "stock_name": "네오셈",
-      "tech": {
-        "정배열": false,
-        "거래량급증": false,
-        "20일모멘텀": false,
-        "RSI과열아님": true,
-        "변동성수축(VCP)": false,
-        "RSI값": 51.8
-      },
-      "transition": false,
-      "passed": 1,
-      "total": 5,
-      "risky_disclosures": [],
-      "current_price": 12320.0,
-      "day_pct": -3.45,
-      "reason": "순매수 상위 10에서 이탈"
-    }
-  ],
+  "excluded": [],
   "new_candidates": [
     {
-      "stock_code": "011200",
-      "stock_name": "HMM",
+      "stock_code": "316140",
+      "stock_name": "우리금융지주",
       "tech": {
-        "정배열": true,
+        "정배열": false,
         "거래량급증": true,
         "20일모멘텀": true,
-        "RSI과열아님": false,
-        "변동성수축(VCP)": true,
-        "RSI값": 74.2
-      },
-      "transition": true,
-      "passed": 4,
-      "total": 5,
-      "risky_disclosures": [],
-      "current_price": 24650.0,
-      "day_pct": 5.57
-    },
-    {
-      "stock_code": "089590",
-      "stock_name": "제주항공",
-      "tech": {
-        "정배열": true,
-        "거래량급증": true,
-        "20일모멘텀": true,
-        "RSI과열아님": false,
+        "RSI과열아님": true,
         "변동성수축(VCP)": false,
-        "RSI값": 71.3
+        "RSI값": 58.6
       },
       "transition": true,
       "passed": 3,
       "total": 5,
       "risky_disclosures": [],
-      "current_price": 9550.0,
-      "day_pct": 15.06
+      "current_price": 33150.0,
+      "day_pct": 3.92
+    },
+    {
+      "stock_code": "027050",
+      "stock_name": "코리아나",
+      "tech": {
+        "정배열": true,
+        "거래량급증": true,
+        "20일모멘텀": true,
+        "RSI과열아님": true,
+        "변동성수축(VCP)": false,
+        "RSI값": 66.3
+      },
+      "transition": true,
+      "passed": 4,
+      "total": 5,
+      "risky_disclosures": [],
+      "current_price": 1510.0,
+      "day_pct": 17.42
+    },
+    {
+      "stock_code": "004990",
+      "stock_name": "롯데지주",
+      "tech": {
+        "정배열": false,
+        "거래량급증": true,
+        "20일모멘텀": true,
+        "RSI과열아님": false,
+        "변동성수축(VCP)": false,
+        "RSI값": 71.4
+      },
+      "transition": true,
+      "passed": 2,
+      "total": 5,
+      "risky_disclosures": [],
+      "current_price": 27350.0,
+      "day_pct": 8.1
     }
   ]
 }
