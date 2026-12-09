@@ -1,43 +1,44 @@
 {
-  "checked_at": "2026-12-09T02:14:18+09:00",
+  "checked_at": "2026-12-09T21:00:04+09:00",
   "kept": [],
-  "excluded": [],
-  "new_candidates": [
-    {
-      "stock_code": "316140",
-      "stock_name": "우리금융지주",
-      "tech": {
-        "정배열": false,
-        "거래량급증": true,
-        "20일모멘텀": true,
-        "RSI과열아님": true,
-        "변동성수축(VCP)": false,
-        "RSI값": 58.6
-      },
-      "transition": true,
-      "passed": 3,
-      "total": 5,
-      "risky_disclosures": [],
-      "current_price": 33150.0,
-      "day_pct": 3.92
-    },
+  "excluded": [
     {
       "stock_code": "027050",
       "stock_name": "코리아나",
       "tech": {
         "정배열": true,
-        "거래량급증": true,
+        "거래량급증": false,
         "20일모멘텀": true,
         "RSI과열아님": true,
         "변동성수축(VCP)": false,
-        "RSI값": 66.3
+        "RSI값": 54.4
       },
-      "transition": true,
-      "passed": 4,
+      "transition": false,
+      "passed": 3,
       "total": 5,
       "risky_disclosures": [],
-      "current_price": 1510.0,
-      "day_pct": 17.42
+      "current_price": 1457.0,
+      "day_pct": -5.82,
+      "reason": "순매수 상위 10에서 이탈"
+    },
+    {
+      "stock_code": "316140",
+      "stock_name": "우리금융지주",
+      "tech": {
+        "정배열": false,
+        "거래량급증": false,
+        "20일모멘텀": true,
+        "RSI과열아님": true,
+        "변동성수축(VCP)": false,
+        "RSI값": 65.8
+      },
+      "transition": false,
+      "passed": 2,
+      "total": 5,
+      "risky_disclosures": [],
+      "current_price": 33600.0,
+      "day_pct": 1.05,
+      "reason": "순매수 상위 10에서 이탈"
     },
     {
       "stock_code": "004990",
@@ -48,14 +49,35 @@
         "20일모멘텀": true,
         "RSI과열아님": false,
         "변동성수축(VCP)": false,
-        "RSI값": 71.4
+        "RSI값": 72.3
       },
-      "transition": true,
+      "transition": false,
       "passed": 2,
       "total": 5,
       "risky_disclosures": [],
-      "current_price": 27350.0,
-      "day_pct": 8.1
+      "current_price": 27850.0,
+      "day_pct": 2.01,
+      "reason": "순매수 상위 10에서 이탈"
+    }
+  ],
+  "new_candidates": [
+    {
+      "stock_code": "011200",
+      "stock_name": "HMM",
+      "tech": {
+        "정배열": true,
+        "거래량급증": true,
+        "20일모멘텀": true,
+        "RSI과열아님": true,
+        "변동성수축(VCP)": true,
+        "RSI값": 67.5
+      },
+      "transition": true,
+      "passed": 5,
+      "total": 5,
+      "risky_disclosures": [],
+      "current_price": 24750.0,
+      "day_pct": 2.91
     }
   ]
 }
