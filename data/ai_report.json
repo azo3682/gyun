@@ -1,552 +1,139 @@
 {
  "meta": {
-  "generated_at": "2026-12-10 06:53",
-  "phase": "장 시작 전 — 전일 마감 기준 데이터 (공휴일이면 직전 거래일)",
-  "notes": [
-   "순매수 상위가 비어 있음(장 시작 전·휴장일이거나 조회 실패)"
-  ],
+  "generated_at": "2026-12-10 20:26",
+  "phase": "장 마감 후 — 오늘 가격 확정 (일별 수급은 증권사 제공 시점에 따라 아직 어제까지일 수 있음)",
+  "notes": [],
   "counts": {
-   "universe": 8,
-   "ok": 8
+   "universe": 14,
+   "ok": 14
   }
  },
  "stocks": [
   {
-   "code": "316140",
-   "name": "우리금융지주",
+   "code": "010170",
+   "name": "대한광통신",
    "sources": [
-    "신호 추적(2026-12-08 전환신호)"
+    "순매수 상위 1위",
+    "거래량 상위 1위"
    ],
    "ranking": {
-    "buy_rank": null,
-    "foreign_net": null,
-    "inst_net": null,
-    "volume_rank": null
+    "buy_rank": 1,
+    "foreign_net": -740000.0,
+    "inst_net": 3442000.0,
+    "volume_rank": 1
    },
    "price": {
-    "current": 33450.0,
-    "change_pct": 0.0,
-    "per": 0.0,
-    "pbr": 0.0,
-    "eps": 0.0,
-    "bps": 0.0,
-    "mktcap_eok": 246436.0,
-    "w52_high": 41500.0,
-    "w52_low": 27000.0
+    "current": 16770.0,
+    "change_pct": 9.11,
+    "per": -69.3,
+    "pbr": 34.15,
+    "eps": -242.0,
+    "bps": 491.0,
+    "mktcap_eok": 26075.0,
+    "w52_high": 31500.0,
+    "w52_low": 2060.0
    },
-   "risk_flags": [],
+   "risk_flags": [
+    "⚠️ 투자주의"
+   ],
    "technical": {
     "transition": false,
     "trend": "하락추세 속 단기 반등 시도",
-    "rsi": 66.1,
+    "rsi": 66.2,
     "aligned": false,
-    "volume_surge": false,
+    "volume_surge": true,
     "momentum_20d": true,
     "vcp": false,
-    "bb_upper": 33637.33912037246,
-    "bb_mid": 31925.0,
-    "bb_lower": 30212.66087962754,
-    "to_upper_pct": 0.5600571610536953,
-    "vs_mid_pct": 4.776820673453397
+    "bb_upper": 16145.002797882342,
+    "bb_mid": 14214.5,
+    "bb_lower": 12283.997202117658,
+    "to_upper_pct": -3.726876577922822,
+    "vs_mid_pct": 17.97812093285025
    },
    "structure": {
     "session_date": "2026-12-10",
-    "prev_close": 33450.0,
-    "prev_high": 33900.0,
-    "open": 33450.0,
-    "high": 33450.0,
-    "low": 33450.0,
-    "gap_pct": 0.0,
-    "range_pos_pct": null,
-    "vs_prev_high_pct": -1.3274336283185861,
-    "vwap": null,
-    "vs_vwap_pct": null,
-    "high20": 33900.0,
-    "low20": 30225.0,
-    "from_high20_pct": -1.3274336283185861,
-    "from_low20_pct": 10.66997518610422
+    "prev_close": 15370.0,
+    "prev_high": 15370.0,
+    "open": 15780.0,
+    "high": 17500.0,
+    "low": 14920.0,
+    "gap_pct": 2.6675341574495803,
+    "range_pos_pct": 71.70542635658916,
+    "vs_prev_high_pct": 9.108653220559537,
+    "vwap": 16572.66,
+    "vs_vwap_pct": 1.1907563420718192,
+    "high20": 17500.0,
+    "low20": 12520.0,
+    "from_high20_pct": -4.171428571428571,
+    "from_low20_pct": 33.94568690095847
    },
    "volume": {
-    "today": null,
-    "prev_day": 2054880.0,
-    "vs_prev_pct": null,
-    "avg5": 1846010.0,
-    "avg20": 1715493.35,
-    "vs_avg20_x": null
+    "today": 32468905.0,
+    "prev_day": 2634913.0,
+    "vs_prev_pct": 1232.26,
+    "avg5": 4502724.0,
+    "avg20": 4594111.55,
+    "vs_avg20_x": 7.067504706105797
    },
    "financial": null,
    "flow": {
-    "daily_asof": "2026-12-09",
+    "daily_asof": "2026-12-10",
     "streak": {
-     "외국인": -1,
-     "기관": 6,
-     "개인": -6
-    },
-    "sum5": {
-     "외국인": -338676,
-     "기관": 1331310,
-     "개인": -975334
-    },
-    "estimate": [],
-    "daily_ok": true,
-    "estimate_ok": true
-   },
-   "disclosures": [],
-   "context": {
-    "sector": "",
-    "momentum": {
-     "cell": "약세",
-     "ret5": 5.0,
-     "ret20": 6.0,
-     "ret60": -4.7,
-     "from_high": -9.7,
-     "rsi": 66.1,
-     "above_ma60": true,
-     "aligned": false,
-     "ma60_rising": false
-    },
-    "recent_disclosures": [
-     {
-      "date": "20261209",
-      "title": "투자설명서(일괄신고)",
-      "rcp_no": "20261209000354",
-      "category": "기타",
-      "tone": "neutral"
-     },
-     {
-      "date": "20261209",
-      "title": "일괄신고추가서류",
-      "rcp_no": "20261209000343",
-      "category": "기타",
-      "tone": "neutral"
-     },
-     {
-      "date": "20261204",
-      "title": "증권발행실적보고서",
-      "rcp_no": "20261204000435",
-      "category": "기타",
-      "tone": "neutral"
-     },
-     {
-      "date": "20261203",
-      "title": "투자설명서(일괄신고)",
-      "rcp_no": "20261203000372",
-      "category": "기타",
-      "tone": "neutral"
-     },
-     {
-      "date": "20261203",
-      "title": "일괄신고추가서류",
-      "rcp_no": "20261203000367",
-      "category": "기타",
-      "tone": "neutral"
-     }
-    ],
-    "disclosure_summary": {
-     "tags": [],
-     "neg": [],
-     "risk": false,
-     "text": "—"
-    }
-   },
-   "scores": {
-    "app_composite": null,
-    "app_notes": [],
-    "swing_check": {
-     "total": 15,
-     "max": 80,
-     "parts": {
-      "수급": 0,
-      "신호": 0,
-      "추세": 0,
-      "가격부담": 15,
-      "재무": null
-     },
-     "penalties": {
-      "등락": 0,
-      "RSI": 0,
-      "볼린저": 5
-     },
-     "notes": [
-      "재무 데이터가 비어 있어 재무 항목을 점수에서 제외 (80점 만점)"
-     ]
-    }
-   },
-   "data_issues": [
-    "재무비율 조회 실패"
-   ]
-  },
-  {
-   "code": "027050",
-   "name": "코리아나",
-   "sources": [
-    "신호 추적(2026-12-08 전환신호)"
-   ],
-   "ranking": {
-    "buy_rank": null,
-    "foreign_net": null,
-    "inst_net": null,
-    "volume_rank": null
-   },
-   "price": {
-    "current": 1434.0,
-    "change_pct": 0.0,
-    "per": -5.76,
-    "pbr": 0.55,
-    "eps": -249.0,
-    "bps": 2600.0,
-    "mktcap_eok": 574.0,
-    "w52_high": 2625.0,
-    "w52_low": 1123.0
-   },
-   "risk_flags": [],
-   "technical": {
-    "transition": false,
-    "trend": "상승추세 진행중",
-    "rsi": 61.3,
-    "aligned": true,
-    "volume_surge": false,
-    "momentum_20d": true,
-    "vcp": false,
-    "bb_upper": 1468.9938606922024,
-    "bb_mid": 1297.85,
-    "bb_lower": 1126.7061393077975,
-    "to_upper_pct": 2.4402971194004364,
-    "vs_mid_pct": 10.49042647455407
-   },
-   "structure": {
-    "session_date": "2026-12-10",
-    "prev_close": 1434.0,
-    "prev_high": 1500.0,
-    "open": 1434.0,
-    "high": 1434.0,
-    "low": 1434.0,
-    "gap_pct": 0.0,
-    "range_pos_pct": null,
-    "vs_prev_high_pct": -4.400000000000004,
-    "vwap": null,
-    "vs_vwap_pct": null,
-    "high20": 1671.0,
-    "low20": 1183.0,
-    "from_high20_pct": -14.183123877917414,
-    "from_low20_pct": 21.21724429416738
-   },
-   "volume": {
-    "today": null,
-    "prev_day": 428714.0,
-    "vs_prev_pct": null,
-    "avg5": 1251723.8,
-    "avg20": 965538.75,
-    "vs_avg20_x": null
-   },
-   "financial": null,
-   "flow": {
-    "daily_asof": "2026-12-09",
-    "streak": {
-     "외국인": 3,
-     "기관": 0,
-     "개인": -3
-    },
-    "sum5": {
-     "외국인": 42163,
-     "기관": 9337,
-     "개인": -936719
-    },
-    "estimate": [],
-    "daily_ok": true,
-    "estimate_ok": true
-   },
-   "disclosures": [],
-   "context": {
-    "sector": "화학",
-    "momentum": {
-     "cell": "약세·급반등",
-     "ret5": 10.6,
-     "ret20": 15.8,
-     "ret60": 7.8,
-     "from_high": -16.4,
-     "rsi": 61.3,
-     "above_ma60": true,
-     "aligned": true,
-     "ma60_rising": true
-    },
-    "recent_disclosures": [],
-    "disclosure_summary": {
-     "tags": [],
-     "neg": [],
-     "risk": false,
-     "text": "—"
-    }
-   },
-   "scores": {
-    "app_composite": null,
-    "app_notes": [],
-    "swing_check": {
-     "total": 40,
-     "max": 80,
-     "parts": {
-      "수급": 0,
-      "신호": 0,
-      "추세": 20,
-      "가격부담": 20,
-      "재무": null
-     },
-     "penalties": {
-      "등락": 0,
-      "RSI": 0,
-      "볼린저": 0
-     },
-     "notes": [
-      "재무 데이터가 비어 있어 재무 항목을 점수에서 제외 (80점 만점)"
-     ]
-    }
-   },
-   "data_issues": [
-    "재무비율 조회 실패"
-   ]
-  },
-  {
-   "code": "004990",
-   "name": "롯데지주",
-   "sources": [
-    "신호 추적(2026-12-08 전환신호)"
-   ],
-   "ranking": {
-    "buy_rank": null,
-    "foreign_net": null,
-    "inst_net": null,
-    "volume_rank": null
-   },
-   "price": {
-    "current": 28200.0,
-    "change_pct": 0.0,
-    "per": -3.12,
-    "pbr": 0.36,
-    "eps": -9028.0,
-    "bps": 79142.0,
-    "mktcap_eok": 28105.0,
-    "w52_high": 39600.0,
-    "w52_low": 20950.0
-   },
-   "risk_flags": [],
-   "technical": {
-    "transition": false,
-    "trend": "상승추세 · 단기 과열",
-    "rsi": 76.3,
-    "aligned": true,
-    "volume_surge": false,
-    "momentum_20d": true,
-    "vcp": false,
-    "bb_upper": 27585.077099303624,
-    "bb_mid": 23222.5,
-    "bb_lower": 18859.922900696376,
-    "to_upper_pct": -2.180577662043892,
-    "vs_mid_pct": 21.433954139304557
-   },
-   "structure": {
-    "session_date": "2026-12-10",
-    "prev_close": 28200.0,
-    "prev_high": 28600.0,
-    "open": 28200.0,
-    "high": 28200.0,
-    "low": 28200.0,
-    "gap_pct": 0.0,
-    "range_pos_pct": null,
-    "vs_prev_high_pct": -1.3986013986013957,
-    "vwap": null,
-    "vs_vwap_pct": null,
-    "high20": 28600.0,
-    "low20": 21100.0,
-    "from_high20_pct": -1.3986013986013957,
-    "from_low20_pct": 33.64928909952607
-   },
-   "volume": {
-    "today": null,
-    "prev_day": 769723.0,
-    "vs_prev_pct": null,
-    "avg5": 624217.4,
-    "avg20": 432139.75,
-    "vs_avg20_x": null
-   },
-   "financial": null,
-   "flow": {
-    "daily_asof": "2026-12-09",
-    "streak": {
-     "외국인": -2,
-     "기관": 3,
-     "개인": -6
-    },
-    "sum5": {
-     "외국인": 16318,
-     "기관": 905135,
-     "개인": -906312
-    },
-    "estimate": [],
-    "daily_ok": true,
-    "estimate_ok": true
-   },
-   "disclosures": [],
-   "context": {
-    "sector": "금융",
-    "momentum": {
-     "cell": "강세·과열",
-     "ret5": 23.1,
-     "ret20": 28.8,
-     "ret60": 12.6,
-     "from_high": -1.4,
-     "rsi": 76.3,
-     "above_ma60": true,
-     "aligned": true,
-     "ma60_rising": true
-    },
-    "recent_disclosures": [
-     {
-      "date": "20261208",
-      "title": "[기재정정]타인에대한채무보증결정(자회사의 주요경영사항)",
-      "rcp_no": "20261208800597",
-      "category": "기타",
-      "tone": "neutral"
-     },
-     {
-      "date": "20261203",
-      "title": "최대주주등소유주식변동신고서",
-      "rcp_no": "20261203800592",
-      "category": "기타",
-      "tone": "neutral"
-     },
-     {
-      "date": "20261203",
-      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcp_no": "20261203000364",
-      "category": "기타",
-      "tone": "neutral"
-     }
-    ],
-    "disclosure_summary": {
-     "tags": [],
-     "neg": [],
-     "risk": false,
-     "text": "—"
-    }
-   },
-   "scores": {
-    "app_composite": null,
-    "app_notes": [],
-    "swing_check": {
-     "total": 30,
-     "max": 80,
-     "parts": {
-      "수급": 0,
-      "신호": 0,
-      "추세": 20,
-      "가격부담": 10,
-      "재무": null
-     },
-     "penalties": {
-      "등락": 0,
-      "RSI": 5,
-      "볼린저": 5
-     },
-     "notes": [
-      "재무 데이터가 비어 있어 재무 항목을 점수에서 제외 (80점 만점)"
-     ]
-    }
-   },
-   "data_issues": [
-    "재무비율 조회 실패"
-   ]
-  },
-  {
-   "code": "253590",
-   "name": "네오셈",
-   "sources": [
-    "신호 추적(2026-12-04 전환신호)"
-   ],
-   "ranking": {
-    "buy_rank": null,
-    "foreign_net": null,
-    "inst_net": null,
-    "volume_rank": null
-   },
-   "price": {
-    "current": 12230.0,
-    "change_pct": 0.0,
-    "per": 97.06,
-    "pbr": 4.36,
-    "eps": 126.0,
-    "bps": 2805.0,
-    "mktcap_eok": 5365.0,
-    "w52_high": 21400.0,
-    "w52_low": 6700.0
-   },
-   "risk_flags": [],
-   "technical": {
-    "transition": false,
-    "trend": "하락추세 속 단기 반등 시도",
-    "rsi": 60.5,
-    "aligned": false,
-    "volume_surge": false,
-    "momentum_20d": false,
-    "vcp": false,
-    "bb_upper": 14732.0667974073,
-    "bb_mid": 12280.0,
-    "bb_lower": 9827.9332025927,
-    "to_upper_pct": 20.458436610035168,
-    "vs_mid_pct": -0.4071661237785018
-   },
-   "structure": {
-    "session_date": "2026-12-10",
-    "prev_close": 12230.0,
-    "prev_high": 12260.0,
-    "open": 12230.0,
-    "high": 12230.0,
-    "low": 12230.0,
-    "gap_pct": 0.0,
-    "range_pos_pct": null,
-    "vs_prev_high_pct": -0.2446982055464897,
-    "vwap": null,
-    "vs_vwap_pct": null,
-    "high20": 17050.0,
-    "low20": 10470.0,
-    "from_high20_pct": -28.269794721407628,
-    "from_low20_pct": 16.809933142311362
-   },
-   "volume": {
-    "today": null,
-    "prev_day": 445450.0,
-    "vs_prev_pct": null,
-    "avg5": 1500414.6,
-    "avg20": 1395867.35,
-    "vs_avg20_x": null
-   },
-   "financial": null,
-   "flow": {
-    "daily_asof": "2026-12-09",
-    "streak": {
-     "외국인": 1,
-     "기관": -3,
+     "외국인": -3,
+     "기관": 5,
      "개인": -1
     },
     "sum5": {
-     "외국인": -32258,
-     "기관": 20203,
-     "개인": 40773
+     "외국인": -4906464,
+     "기관": 8388362,
+     "개인": -3389049
     },
-    "estimate": [],
+    "estimate": [
+     {
+      "time": "09:30",
+      "frgn": -464000,
+      "orgn": 0,
+      "slot": "1"
+     },
+     {
+      "time": "10:00",
+      "frgn": -647000,
+      "orgn": 14000,
+      "slot": "2"
+     },
+     {
+      "time": "11:20",
+      "frgn": -341000,
+      "orgn": 575000,
+      "slot": "3"
+     },
+     {
+      "time": "13:20",
+      "frgn": -563000,
+      "orgn": 2507000,
+      "slot": "4"
+     },
+     {
+      "time": "14:30",
+      "frgn": -740000,
+      "orgn": 3442000,
+      "slot": "5"
+     }
+    ],
     "daily_ok": true,
     "estimate_ok": true
    },
    "disclosures": [],
    "context": {
-    "sector": "기계·장비",
+    "sector": "전기·전자",
     "momentum": {
-     "cell": "약세",
-     "ret5": -5.0,
-     "ret20": -24.2,
-     "ret60": 6.0,
-     "from_high": -35.5,
-     "rsi": 60.5,
-     "above_ma60": false,
+     "cell": "강세·과열",
+     "ret5": 14.3,
+     "ret20": 28.6,
+     "ret60": 18.5,
+     "from_high": -15.6,
+     "rsi": 66.2,
+     "above_ma60": true,
      "aligned": false,
      "ma60_rising": true
     },
@@ -562,19 +149,19 @@
     "app_composite": null,
     "app_notes": [],
     "swing_check": {
-     "total": 20,
+     "total": 29,
      "max": 80,
      "parts": {
-      "수급": 0,
+      "수급": 20,
       "신호": 0,
       "추세": 0,
-      "가격부담": 20,
+      "가격부담": 9,
       "재무": null
      },
      "penalties": {
-      "등락": 0,
+      "등락": 6,
       "RSI": 0,
-      "볼린저": 0
+      "볼린저": 5
      },
      "notes": [
       "재무 데이터가 비어 있어 재무 항목을 점수에서 제외 (80점 만점)"
@@ -589,23 +176,25 @@
    "code": "005930",
    "name": "삼성전자",
    "sources": [
+    "순매수 상위 2위",
     "신호 추적(2026-12-04 거래량·수급 동시)",
-    "신호 추적(2026-12-03 거래량·수급 동시)"
+    "신호 추적(2026-12-03 거래량·수급 동시)",
+    "거래량 상위 2위"
    ],
    "ranking": {
-    "buy_rank": null,
-    "foreign_net": null,
-    "inst_net": null,
-    "volume_rank": null
+    "buy_rank": 2,
+    "foreign_net": 875000.0,
+    "inst_net": 330000.0,
+    "volume_rank": 2
    },
    "price": {
-    "current": 182400.0,
-    "change_pct": 0.0,
-    "per": 27.62,
-    "pbr": 2.85,
-    "eps": 6605.0,
+    "current": 186700.0,
+    "change_pct": 2.36,
+    "per": 28.44,
+    "pbr": 2.92,
+    "eps": 6564.0,
     "bps": 63997.0,
-    "mktcap_eok": 10663612.0,
+    "mktcap_eok": 10915002.0,
     "w52_high": 374500.0,
     "w52_low": 102700.0
    },
@@ -613,56 +202,87 @@
    "technical": {
     "transition": false,
     "trend": "추세적 하락 지속",
-    "rsi": 49.6,
+    "rsi": 51.9,
     "aligned": false,
     "volume_surge": false,
     "momentum_20d": false,
     "vcp": false,
-    "bb_upper": 206861.94880821044,
-    "bb_mid": 188165.0,
-    "bb_lower": 169468.05119178956,
-    "to_upper_pct": 13.411156144852221,
-    "vs_mid_pct": -3.0638003879573827
+    "bb_upper": 206895.83674928884,
+    "bb_mid": 188380.0,
+    "bb_lower": 169864.16325071116,
+    "to_upper_pct": 10.817266603796917,
+    "vs_mid_pct": -0.8918144176664144
    },
    "structure": {
     "session_date": "2026-12-10",
     "prev_close": 182400.0,
     "prev_high": 184200.0,
-    "open": 182400.0,
-    "high": 182400.0,
-    "low": 182400.0,
-    "gap_pct": 0.0,
-    "range_pos_pct": null,
-    "vs_prev_high_pct": -0.9771986970684043,
-    "vwap": null,
-    "vs_vwap_pct": null,
+    "open": 190000.0,
+    "high": 191700.0,
+    "low": 184100.0,
+    "gap_pct": 4.166666666666674,
+    "range_pos_pct": 34.21052631578947,
+    "vs_prev_high_pct": 1.357220412595006,
+    "vwap": 187372.11,
+    "vs_vwap_pct": -0.3587033310346932,
     "high20": 216000.0,
     "low20": 169000.0,
-    "from_high20_pct": -15.555555555555555,
-    "from_low20_pct": 7.928994082840246
+    "from_high20_pct": -13.564814814814818,
+    "from_low20_pct": 10.473372781065082
    },
    "volume": {
-    "today": null,
+    "today": 25155133.0,
     "prev_day": 11748076.0,
-    "vs_prev_pct": null,
+    "vs_prev_pct": 214.12,
     "avg5": 16071324.2,
     "avg20": 17023521.75,
-    "vs_avg20_x": null
+    "vs_avg20_x": 1.4776691550325067
    },
    "financial": null,
    "flow": {
-    "daily_asof": "2026-12-09",
+    "daily_asof": "2026-12-10",
     "streak": {
-     "외국인": -4,
-     "기관": -3,
-     "개인": 3
+     "외국인": 1,
+     "기관": 1,
+     "개인": -1
     },
     "sum5": {
-     "외국인": -2476363,
-     "기관": 1230029,
-     "개인": 1164282
+     "외국인": -3688035,
+     "기관": -104920,
+     "개인": 3586674
     },
-    "estimate": [],
+    "estimate": [
+     {
+      "time": "09:30",
+      "frgn": 619000,
+      "orgn": 0,
+      "slot": "1"
+     },
+     {
+      "time": "10:00",
+      "frgn": 1186000,
+      "orgn": 138000,
+      "slot": "2"
+     },
+     {
+      "time": "11:20",
+      "frgn": 268000,
+      "orgn": 237000,
+      "slot": "3"
+     },
+     {
+      "time": "13:20",
+      "frgn": 481000,
+      "orgn": 286000,
+      "slot": "4"
+     },
+     {
+      "time": "14:30",
+      "frgn": 875000,
+      "orgn": 330000,
+      "slot": "5"
+     }
+    ],
     "daily_ok": true,
     "estimate_ok": true
    },
@@ -673,11 +293,11 @@
     "sector": "전기·전자",
     "momentum": {
      "cell": "약세",
-     "ret5": -9.3,
-     "ret20": -12.3,
-     "ret60": -29.7,
-     "from_high": -36.7,
-     "rsi": 49.6,
+     "ret5": -7.1,
+     "ret20": -10.2,
+     "ret60": -28.1,
+     "from_high": -35.2,
+     "rsi": 51.9,
      "above_ma60": false,
      "aligned": false,
      "ma60_rising": false
@@ -755,6 +375,1663 @@
     "app_composite": null,
     "app_notes": [],
     "swing_check": {
+     "total": 40,
+     "max": 80,
+     "parts": {
+      "수급": 20,
+      "신호": 0,
+      "추세": 0,
+      "가격부담": 20,
+      "재무": null
+     },
+     "penalties": {
+      "등락": 0,
+      "RSI": 0,
+      "볼린저": 0
+     },
+     "notes": [
+      "재무 데이터가 비어 있어 재무 항목을 점수에서 제외 (80점 만점)"
+     ]
+    }
+   },
+   "data_issues": [
+    "재무비율 조회 실패"
+   ]
+  },
+  {
+   "code": "347700",
+   "name": "스피어",
+   "sources": [
+    "순매수 상위 3위"
+   ],
+   "ranking": {
+    "buy_rank": 3,
+    "foreign_net": -35000.0,
+    "inst_net": 947000.0,
+    "volume_rank": null
+   },
+   "price": {
+    "current": 24250.0,
+    "change_pct": 4.98,
+    "per": 4850.0,
+    "pbr": 16.34,
+    "eps": 5.0,
+    "bps": 1484.0,
+    "mktcap_eok": 12501.0,
+    "w52_high": 57300.0,
+    "w52_low": 7990.0
+   },
+   "risk_flags": [
+    "⚠️ 투자경고"
+   ],
+   "technical": {
+    "transition": false,
+    "trend": "상승추세 · 단기 과열",
+    "rsi": 70.3,
+    "aligned": true,
+    "volume_surge": true,
+    "momentum_20d": true,
+    "vcp": false,
+    "bb_upper": 28543.59054420382,
+    "bb_mid": 20828.5,
+    "bb_lower": 13113.40945579618,
+    "to_upper_pct": 17.705528017335336,
+    "vs_mid_pct": 16.427011066567452
+   },
+   "structure": {
+    "session_date": "2026-12-10",
+    "prev_close": 23100.0,
+    "prev_high": 23850.0,
+    "open": 23550.0,
+    "high": 26900.0,
+    "low": 23250.0,
+    "gap_pct": 1.9480519480519431,
+    "range_pos_pct": 27.397260273972602,
+    "vs_prev_high_pct": 1.6771488469601747,
+    "vwap": 25257.65,
+    "vs_vwap_pct": -3.989484374041141,
+    "high20": 28000.0,
+    "low20": 14050.0,
+    "from_high20_pct": -13.392857142857139,
+    "from_low20_pct": 72.59786476868328
+   },
+   "volume": {
+    "today": 4113976.0,
+    "prev_day": 632624.0,
+    "vs_prev_pct": 650.3,
+    "avg5": 1546642.4,
+    "avg20": 1589815.3,
+    "vs_avg20_x": 2.587706886454043
+   },
+   "financial": null,
+   "flow": {
+    "daily_asof": "2026-12-10",
+    "streak": {
+     "외국인": -3,
+     "기관": 4,
+     "개인": -4
+    },
+    "sum5": {
+     "외국인": -695008,
+     "기관": 1837958,
+     "개인": -1066944
+    },
+    "estimate": [
+     {
+      "time": "09:30",
+      "frgn": 5000,
+      "orgn": 0,
+      "slot": "1"
+     },
+     {
+      "time": "10:00",
+      "frgn": 19000,
+      "orgn": 0,
+      "slot": "2"
+     },
+     {
+      "time": "11:20",
+      "frgn": 56000,
+      "orgn": 11000,
+      "slot": "3"
+     },
+     {
+      "time": "13:20",
+      "frgn": -14000,
+      "orgn": 583000,
+      "slot": "4"
+     },
+     {
+      "time": "14:30",
+      "frgn": -35000,
+      "orgn": 947000,
+      "slot": "5"
+     }
+    ],
+    "daily_ok": true,
+    "estimate_ok": true
+   },
+   "disclosures": [],
+   "context": {
+    "sector": "IT 서비스",
+    "momentum": {
+     "cell": "강세·과열",
+     "ret5": -7.1,
+     "ret20": 52.6,
+     "ret60": 20.9,
+     "from_high": -14.3,
+     "rsi": 70.3,
+     "above_ma60": true,
+     "aligned": true,
+     "ma60_rising": true
+    },
+    "recent_disclosures": [
+     {
+      "date": "20261209",
+      "title": "주주명부폐쇄기간또는기준일설정",
+      "rcp_no": "20261209900354",
+      "category": "기타",
+      "tone": "neutral"
+     },
+     {
+      "date": "20261209",
+      "title": "[기재정정]단일판매ㆍ공급계약체결",
+      "rcp_no": "20261209900337",
+      "category": "수주·공급계약",
+      "tone": "pos"
+     },
+     {
+      "date": "20261204",
+      "title": "단일판매ㆍ공급계약체결",
+      "rcp_no": "20261204900414",
+      "category": "수주·공급계약",
+      "tone": "pos"
+     }
+    ],
+    "disclosure_summary": {
+     "tags": [
+      "수주·공급계약"
+     ],
+     "neg": [],
+     "risk": false,
+     "text": "수주·공급계약"
+    }
+   },
+   "scores": {
+    "app_composite": null,
+    "app_notes": [],
+    "swing_check": {
+     "total": 45,
+     "max": 80,
+     "parts": {
+      "수급": 10,
+      "신호": 0,
+      "추세": 20,
+      "가격부담": 15,
+      "재무": null
+     },
+     "penalties": {
+      "등락": 0,
+      "RSI": 5,
+      "볼린저": 0
+     },
+     "notes": [
+      "재무 데이터가 비어 있어 재무 항목을 점수에서 제외 (80점 만점)"
+     ]
+    }
+   },
+   "data_issues": [
+    "재무비율 조회 실패"
+   ]
+  },
+  {
+   "code": "000660",
+   "name": "SK하이닉스",
+   "sources": [
+    "순매수 상위 4위"
+   ],
+   "ranking": {
+    "buy_rank": 4,
+    "foreign_net": 165000.0,
+    "inst_net": -1000.0,
+    "volume_rank": null
+   },
+   "price": {
+    "current": 1253000.0,
+    "change_pct": 1.95,
+    "per": 21.25,
+    "pbr": 7.3,
+    "eps": 58955.0,
+    "bps": 171751.0,
+    "mktcap_eok": 8856193.0,
+    "w52_high": 2987000.0,
+    "w52_low": 525000.0
+   },
+   "risk_flags": [],
+   "technical": {
+    "transition": false,
+    "trend": "하락추세 속 단기 반등 시도",
+    "rsi": 59.5,
+    "aligned": false,
+    "volume_surge": false,
+    "momentum_20d": false,
+    "vcp": false,
+    "bb_upper": 1355912.9648521212,
+    "bb_mid": 1183700.0,
+    "bb_lower": 1011487.0351478788,
+    "to_upper_pct": 8.213325207671286,
+    "vs_mid_pct": 5.854523950325241
+   },
+   "structure": {
+    "session_date": "2026-12-10",
+    "prev_close": 1229000.0,
+    "prev_high": 1255000.0,
+    "open": 1298000.0,
+    "high": 1312000.0,
+    "low": 1250000.0,
+    "gap_pct": 5.614320585842147,
+    "range_pos_pct": 4.838709677419355,
+    "vs_prev_high_pct": -0.1593625498008011,
+    "vwap": 1275094.31,
+    "vs_vwap_pct": -1.7327588890268086,
+    "high20": 1431000.0,
+    "low20": 1022000.0,
+    "from_high20_pct": -12.438853948287909,
+    "from_low20_pct": 22.602739726027398
+   },
+   "volume": {
+    "today": 3310399.0,
+    "prev_day": 2189951.0,
+    "vs_prev_pct": 151.16,
+    "avg5": 3549743.8,
+    "avg20": 3838141.05,
+    "vs_avg20_x": 0.862500610810017
+   },
+   "financial": null,
+   "flow": {
+    "daily_asof": "2026-12-10",
+    "streak": {
+     "외국인": -6,
+     "기관": 1,
+     "개인": -1
+    },
+    "sum5": {
+     "외국인": -2256573,
+     "기관": -549066,
+     "개인": -637550
+    },
+    "estimate": [
+     {
+      "time": "09:30",
+      "frgn": 112000,
+      "orgn": 0,
+      "slot": "1"
+     },
+     {
+      "time": "10:00",
+      "frgn": 108000,
+      "orgn": 22000,
+      "slot": "2"
+     },
+     {
+      "time": "11:20",
+      "frgn": 152000,
+      "orgn": 9000,
+      "slot": "3"
+     },
+     {
+      "time": "13:20",
+      "frgn": 165000,
+      "orgn": 5000,
+      "slot": "4"
+     },
+     {
+      "time": "14:30",
+      "frgn": 165000,
+      "orgn": -1000,
+      "slot": "5"
+     }
+    ],
+    "daily_ok": true,
+    "estimate_ok": true
+   },
+   "disclosures": [],
+   "context": {
+    "sector": "전기·전자",
+    "momentum": {
+     "cell": "약세",
+     "ret5": -6.3,
+     "ret20": -0.1,
+     "ret60": -30.8,
+     "from_high": -35.2,
+     "rsi": 59.5,
+     "above_ma60": false,
+     "aligned": false,
+     "ma60_rising": false
+    },
+    "recent_disclosures": [
+     {
+      "date": "20261210",
+      "title": "주요사항보고서(자기주식처분결정)",
+      "rcp_no": "20261210000762",
+      "category": "자사주 처분",
+      "tone": "neg"
+     },
+     {
+      "date": "20261209",
+      "title": "[기재정정]임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcp_no": "20261209000475",
+      "category": "기타",
+      "tone": "neutral"
+     },
+     {
+      "date": "20261209",
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcp_no": "20261209000448",
+      "category": "기타",
+      "tone": "neutral"
+     },
+     {
+      "date": "20261208",
+      "title": "조회공시요구(풍문또는보도)에대한답변(부인)",
+      "rcp_no": "20261208800566",
+      "category": "기타",
+      "tone": "neutral"
+     },
+     {
+      "date": "20261203",
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcp_no": "20261203000407",
+      "category": "기타",
+      "tone": "neutral"
+     },
+     {
+      "date": "20261203",
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcp_no": "20261203000402",
+      "category": "기타",
+      "tone": "neutral"
+     }
+    ],
+    "disclosure_summary": {
+     "tags": [
+      "자사주 처분"
+     ],
+     "neg": [
+      "자사주 처분"
+     ],
+     "risk": true,
+     "text": "⚠️자사주 처분"
+    }
+   },
+   "scores": {
+    "app_composite": null,
+    "app_notes": [],
+    "swing_check": {
+     "total": 30,
+     "max": 80,
+     "parts": {
+      "수급": 10,
+      "신호": 0,
+      "추세": 0,
+      "가격부담": 20,
+      "재무": null
+     },
+     "penalties": {
+      "등락": 0,
+      "RSI": 0,
+      "볼린저": 0
+     },
+     "notes": [
+      "재무 데이터가 비어 있어 재무 항목을 점수에서 제외 (80점 만점)"
+     ]
+    }
+   },
+   "data_issues": [
+    "재무비율 조회 실패"
+   ]
+  },
+  {
+   "code": "115180",
+   "name": "큐리언트",
+   "sources": [
+    "순매수 상위 5위"
+   ],
+   "ranking": {
+    "buy_rank": 5,
+    "foreign_net": -401000.0,
+    "inst_net": 1020000.0,
+    "volume_rank": null
+   },
+   "price": {
+    "current": 22000.0,
+    "change_pct": 5.77,
+    "per": -28.39,
+    "pbr": 26.6,
+    "eps": -775.0,
+    "bps": 827.0,
+    "mktcap_eok": 8258.0,
+    "w52_high": 62900.0,
+    "w52_low": 11000.0
+   },
+   "risk_flags": [],
+   "technical": {
+    "transition": true,
+    "trend": "하락추세 속 단기 반등 시도",
+    "rsi": 74.5,
+    "aligned": false,
+    "volume_surge": true,
+    "momentum_20d": true,
+    "vcp": true,
+    "bb_upper": 23452.97350327287,
+    "bb_mid": 16179.0,
+    "bb_lower": 8905.026496727129,
+    "to_upper_pct": 6.60442501487668,
+    "vs_mid_pct": 35.978737870078504
+   },
+   "structure": {
+    "session_date": "2026-12-10",
+    "prev_close": 20800.0,
+    "prev_high": 21500.0,
+    "open": 21550.0,
+    "high": 23900.0,
+    "low": 20800.0,
+    "gap_pct": 3.605769230769229,
+    "range_pos_pct": 38.70967741935484,
+    "vs_prev_high_pct": 2.3255813953488413,
+    "vwap": 22647.44,
+    "vs_vwap_pct": -2.8587778574531986,
+    "high20": 23900.0,
+    "low20": 11000.0,
+    "from_high20_pct": -7.949790794979084,
+    "from_low20_pct": 100.0
+   },
+   "volume": {
+    "today": 3471780.0,
+    "prev_day": 330659.0,
+    "vs_prev_pct": 1049.96,
+    "avg5": 444531.4,
+    "avg20": 467713.5,
+    "vs_avg20_x": 7.422877466654266
+   },
+   "financial": null,
+   "flow": {
+    "daily_asof": "2026-12-10",
+    "streak": {
+     "외국인": -2,
+     "기관": 6,
+     "개인": -8
+    },
+    "sum5": {
+     "외국인": -1069145,
+     "기관": 2438474,
+     "개인": -1156614
+    },
+    "estimate": [
+     {
+      "time": "09:30",
+      "frgn": 3000,
+      "orgn": 0,
+      "slot": "1"
+     },
+     {
+      "time": "10:00",
+      "frgn": 2000,
+      "orgn": 4000,
+      "slot": "2"
+     },
+     {
+      "time": "11:20",
+      "frgn": -41000,
+      "orgn": 173000,
+      "slot": "3"
+     },
+     {
+      "time": "13:20",
+      "frgn": -199000,
+      "orgn": 715000,
+      "slot": "4"
+     },
+     {
+      "time": "14:30",
+      "frgn": -401000,
+      "orgn": 1020000,
+      "slot": "5"
+     }
+    ],
+    "daily_ok": true,
+    "estimate_ok": true
+   },
+   "disclosures": [
+    "20261203 주요사항보고서(유상증자결정)",
+    "20261127 [기재정정]유상증자또는주식관련사채등의청약결과(자율공시)              ",
+    "20261126 유상증자또는주식관련사채등의청약결과(자율공시)              ",
+    "20261123 [기재정정]주요사항보고서(유상증자결정)",
+    "20261123 유상증자최종발행가액확정              "
+   ],
+   "context": {
+    "sector": "일반서비스",
+    "momentum": {
+     "cell": "약세",
+     "ret5": 0.7,
+     "ret20": 33.8,
+     "ret60": 5.8,
+     "from_high": -21.4,
+     "rsi": 74.5,
+     "above_ma60": true,
+     "aligned": false,
+     "ma60_rising": false
+    },
+    "recent_disclosures": [
+     {
+      "date": "20261203",
+      "title": "주요사항보고서(유상증자결정)",
+      "rcp_no": "20261203000464",
+      "category": "희석 우려",
+      "tone": "neg"
+     },
+     {
+      "date": "20261203",
+      "title": "주요사항보고서(전환사채권발행결정)",
+      "rcp_no": "20261203000456",
+      "category": "희석 우려",
+      "tone": "neg"
+     },
+     {
+      "date": "20261203",
+      "title": "주요사항보고서(전환사채권발행결정)",
+      "rcp_no": "20261203000455",
+      "category": "희석 우려",
+      "tone": "neg"
+     },
+     {
+      "date": "20261203",
+      "title": "주요사항보고서(자본으로인정되는채무증권발행결정)",
+      "rcp_no": "20261203000460",
+      "category": "기타",
+      "tone": "neutral"
+     },
+     {
+      "date": "20261203",
+      "title": "증권발행실적보고서",
+      "rcp_no": "20261203000317",
+      "category": "기타",
+      "tone": "neutral"
+     },
+     {
+      "date": "20261203",
+      "title": "증권발행결과(자율공시)",
+      "rcp_no": "20261203900402",
+      "category": "기타",
+      "tone": "neutral"
+     }
+    ],
+    "disclosure_summary": {
+     "tags": [
+      "희석 우려"
+     ],
+     "neg": [
+      "희석 우려"
+     ],
+     "risk": true,
+     "text": "⚠️희석 우려"
+    }
+   },
+   "scores": {
+    "app_composite": null,
+    "app_notes": [],
+    "swing_check": {
+     "total": 45,
+     "max": 80,
+     "parts": {
+      "수급": 10,
+      "신호": 20,
+      "추세": 0,
+      "가격부담": 15,
+      "재무": null
+     },
+     "penalties": {
+      "등락": 0,
+      "RSI": 5,
+      "볼린저": 0
+     },
+     "notes": [
+      "재무 데이터가 비어 있어 재무 항목을 점수에서 제외 (80점 만점)"
+     ]
+    }
+   },
+   "data_issues": [
+    "재무비율 조회 실패"
+   ]
+  },
+  {
+   "code": "203650",
+   "name": "드림시큐리티",
+   "sources": [
+    "순매수 상위 6위",
+    "거래량 상위 5위"
+   ],
+   "ranking": {
+    "buy_rank": 6,
+    "foreign_net": 275000.0,
+    "inst_net": 280000.0,
+    "volume_rank": 5
+   },
+   "price": {
+    "current": 3690.0,
+    "change_pct": 11.14,
+    "per": 43.93,
+    "pbr": 2.97,
+    "eps": 84.0,
+    "bps": 1244.0,
+    "mktcap_eok": 3753.0,
+    "w52_high": 4810.0,
+    "w52_low": 1400.0
+   },
+   "risk_flags": [
+    "⚠️ 투자경고"
+   ],
+   "technical": {
+    "transition": false,
+    "trend": "상승추세 · 단기 과열",
+    "rsi": 77.9,
+    "aligned": true,
+    "volume_surge": false,
+    "momentum_20d": true,
+    "vcp": false,
+    "bb_upper": 4007.7408052307155,
+    "bb_mid": 2599.2,
+    "bb_lower": 1190.6591947692839,
+    "to_upper_pct": 8.610861930371705,
+    "vs_mid_pct": 41.96675900277009
+   },
+   "structure": {
+    "session_date": "2026-12-10",
+    "prev_close": 3320.0,
+    "prev_high": 3530.0,
+    "open": 3325.0,
+    "high": 3935.0,
+    "low": 3180.0,
+    "gap_pct": 0.1506024096385561,
+    "range_pos_pct": 67.54966887417218,
+    "vs_prev_high_pct": 4.532577903682711,
+    "vwap": 3620.23,
+    "vs_vwap_pct": 1.9272256182618186,
+    "high20": 4200.0,
+    "low20": 1840.0,
+    "from_high20_pct": -12.142857142857144,
+    "from_low20_pct": 100.54347826086958
+   },
+   "volume": {
+    "today": 15977605.0,
+    "prev_day": 7702587.0,
+    "vs_prev_pct": 207.43,
+    "avg5": 29441236.8,
+    "avg20": 11170627.4,
+    "vs_avg20_x": 1.4303229736227707
+   },
+   "financial": null,
+   "flow": {
+    "daily_asof": "2026-12-10",
+    "streak": {
+     "외국인": 2,
+     "기관": 2,
+     "개인": -2
+    },
+    "sum5": {
+     "외국인": 1340362,
+     "기관": 1603491,
+     "개인": -2836724
+    },
+    "estimate": [
+     {
+      "time": "09:30",
+      "frgn": 55000,
+      "orgn": 0,
+      "slot": "1"
+     },
+     {
+      "time": "10:00",
+      "frgn": 35000,
+      "orgn": 16000,
+      "slot": "2"
+     },
+     {
+      "time": "11:20",
+      "frgn": 143000,
+      "orgn": 75000,
+      "slot": "3"
+     },
+     {
+      "time": "13:20",
+      "frgn": 246000,
+      "orgn": 207000,
+      "slot": "4"
+     },
+     {
+      "time": "14:30",
+      "frgn": 275000,
+      "orgn": 280000,
+      "slot": "5"
+     }
+    ],
+    "daily_ok": true,
+    "estimate_ok": true
+   },
+   "disclosures": [],
+   "context": {
+    "sector": "IT 서비스",
+    "momentum": {
+     "cell": "강세·과열",
+     "ret5": 6.6,
+     "ret20": 77.0,
+     "ret60": 40.8,
+     "from_high": -12.1,
+     "rsi": 77.9,
+     "above_ma60": true,
+     "aligned": true,
+     "ma60_rising": true
+    },
+    "recent_disclosures": [
+     {
+      "date": "20261204",
+      "title": "주식등의대량보유상황보고서(일반)",
+      "rcp_no": "20261204000615",
+      "category": "기타",
+      "tone": "neutral"
+     }
+    ],
+    "disclosure_summary": {
+     "tags": [],
+     "neg": [],
+     "risk": false,
+     "text": "—"
+    }
+   },
+   "scores": {
+    "app_composite": null,
+    "app_notes": [],
+    "swing_check": {
+     "total": 45,
+     "max": 80,
+     "parts": {
+      "수급": 20,
+      "신호": 0,
+      "추세": 20,
+      "가격부담": 5,
+      "재무": null
+     },
+     "penalties": {
+      "등락": 10,
+      "RSI": 5,
+      "볼린저": 0
+     },
+     "notes": [
+      "재무 데이터가 비어 있어 재무 항목을 점수에서 제외 (80점 만점)"
+     ]
+    }
+   },
+   "data_issues": [
+    "재무비율 조회 실패"
+   ]
+  },
+  {
+   "code": "950160",
+   "name": "코오롱티슈진",
+   "sources": [
+    "순매수 상위 7위"
+   ],
+   "ranking": {
+    "buy_rank": 7,
+    "foreign_net": 506000.0,
+    "inst_net": 2000.0,
+    "volume_rank": null
+   },
+   "price": {
+    "current": 13260.0,
+    "change_pct": 30.0,
+    "per": -30.55,
+    "pbr": 7.23,
+    "eps": -434.0,
+    "bps": 1834.0,
+    "mktcap_eok": 11267.0,
+    "w52_high": 149000.0,
+    "w52_low": 8050.0
+   },
+   "risk_flags": [],
+   "technical": {
+    "transition": false,
+    "trend": "추세적 하락 지속",
+    "rsi": 54.2,
+    "aligned": false,
+    "volume_surge": true,
+    "momentum_20d": true,
+    "vcp": false,
+    "bb_upper": 17810.617543595417,
+    "bb_mid": 13244.0,
+    "bb_lower": 8677.382456404583,
+    "to_upper_pct": 34.31838268171505,
+    "vs_mid_pct": 0.12080942313501541
+   },
+   "structure": {
+    "session_date": "2026-12-10",
+    "prev_close": 10200.0,
+    "prev_high": 11340.0,
+    "open": 10400.0,
+    "high": 13260.0,
+    "low": 10340.0,
+    "gap_pct": 1.9607843137254832,
+    "range_pos_pct": 100.0,
+    "vs_prev_high_pct": 16.93121693121693,
+    "vwap": 12436.34,
+    "vs_vwap_pct": 6.623009663614865,
+    "high20": 18000.0,
+    "low20": 8050.0,
+    "from_high20_pct": -26.333333333333332,
+    "from_low20_pct": 64.72049689440993
+   },
+   "volume": {
+    "today": 11928720.0,
+    "prev_day": 18854215.0,
+    "vs_prev_pct": 63.27,
+    "avg5": 5146030.4,
+    "avg20": 1874649.05,
+    "vs_avg20_x": 6.363175016678455
+   },
+   "financial": null,
+   "flow": {
+    "daily_asof": "2026-12-10",
+    "streak": {
+     "외국인": 1,
+     "기관": 3,
+     "개인": -1
+    },
+    "sum5": {
+     "외국인": 38425,
+     "기관": 21253,
+     "개인": 16072
+    },
+    "estimate": [
+     {
+      "time": "09:30",
+      "frgn": 247000,
+      "orgn": 0,
+      "slot": "1"
+     },
+     {
+      "time": "10:00",
+      "frgn": 375000,
+      "orgn": 0,
+      "slot": "2"
+     },
+     {
+      "time": "11:20",
+      "frgn": 410000,
+      "orgn": 2000,
+      "slot": "3"
+     },
+     {
+      "time": "13:20",
+      "frgn": 528000,
+      "orgn": 2000,
+      "slot": "4"
+     },
+     {
+      "time": "14:30",
+      "frgn": 506000,
+      "orgn": 2000,
+      "slot": "5"
+     }
+    ],
+    "daily_ok": true,
+    "estimate_ok": true
+   },
+   "disclosures": [
+    "20261209 주요사항보고서(유상증자결정)"
+   ],
+   "context": {
+    "sector": "",
+    "momentum": {
+     "cell": "약세",
+     "ret5": -14.4,
+     "ret20": 5.7,
+     "ret60": -21.3,
+     "from_high": -58.4,
+     "rsi": 54.2,
+     "above_ma60": false,
+     "aligned": false,
+     "ma60_rising": false
+    },
+    "recent_disclosures": [
+     {
+      "date": "20261209",
+      "title": "주요사항보고서(유상증자결정)",
+      "rcp_no": "20261209000047",
+      "category": "희석 우려",
+      "tone": "neg"
+     },
+     {
+      "date": "20261207",
+      "title": "기업설명회(IR)개최",
+      "rcp_no": "20261207900908",
+      "category": "기타",
+      "tone": "neutral"
+     },
+     {
+      "date": "20261207",
+      "title": "투자판단관련주요경영사항(임상시험결과)              (TGC 12301 Study 탑라인 데이터 )",
+      "rcp_no": "20261207900850",
+      "category": "기타",
+      "tone": "neutral"
+     }
+    ],
+    "disclosure_summary": {
+     "tags": [
+      "희석 우려"
+     ],
+     "neg": [
+      "희석 우려"
+     ],
+     "risk": true,
+     "text": "⚠️희석 우려"
+    }
+   },
+   "scores": {
+    "app_composite": null,
+    "app_notes": [],
+    "swing_check": {
+     "total": 20,
+     "max": 80,
+     "parts": {
+      "수급": 10,
+      "신호": 0,
+      "추세": 0,
+      "가격부담": 10,
+      "재무": null
+     },
+     "penalties": {
+      "등락": 10,
+      "RSI": 0,
+      "볼린저": 0
+     },
+     "notes": [
+      "재무 데이터가 비어 있어 재무 항목을 점수에서 제외 (80점 만점)"
+     ]
+    }
+   },
+   "data_issues": [
+    "재무비율 조회 실패"
+   ]
+  },
+  {
+   "code": "328130",
+   "name": "루닛",
+   "sources": [
+    "순매수 상위 8위"
+   ],
+   "ranking": {
+    "buy_rank": 8,
+    "foreign_net": 395000.0,
+    "inst_net": 66000.0,
+    "volume_rank": null
+   },
+   "price": {
+    "current": 17160.0,
+    "change_pct": 8.95,
+    "per": -22.58,
+    "pbr": 7.81,
+    "eps": -760.0,
+    "bps": 2196.0,
+    "mktcap_eok": 12777.0,
+    "w52_high": 49800.0,
+    "w52_low": 8180.0
+   },
+   "risk_flags": [],
+   "technical": {
+    "transition": false,
+    "trend": "상승추세 속 단기 조정",
+    "rsi": 55.6,
+    "aligned": false,
+    "volume_surge": false,
+    "momentum_20d": true,
+    "vcp": true,
+    "bb_upper": 18267.107284179077,
+    "bb_mid": 16352.5,
+    "bb_lower": 14437.892715820923,
+    "to_upper_pct": 6.451674150227715,
+    "vs_mid_pct": 4.9380828619477235
+   },
+   "structure": {
+    "session_date": "2026-12-10",
+    "prev_close": 15750.0,
+    "prev_high": 16050.0,
+    "open": 15850.0,
+    "high": 17700.0,
+    "low": 15850.0,
+    "gap_pct": 0.6349206349206327,
+    "range_pos_pct": 70.8108108108108,
+    "vs_prev_high_pct": 6.915887850467284,
+    "vwap": 17063.77,
+    "vs_vwap_pct": 0.5639433724200504,
+    "high20": 20200.0,
+    "low20": 13750.0,
+    "from_high20_pct": -15.049504950495052,
+    "from_low20_pct": 24.8
+   },
+   "volume": {
+    "today": 2871575.0,
+    "prev_day": 1130400.0,
+    "vs_prev_pct": 254.03,
+    "avg5": 1266441.0,
+    "avg20": 2000053.75,
+    "vs_avg20_x": 1.4357489142479296
+   },
+   "financial": null,
+   "flow": {
+    "daily_asof": "2026-12-10",
+    "streak": {
+     "외국인": 1,
+     "기관": -1,
+     "개인": -4
+    },
+    "sum5": {
+     "외국인": 548692,
+     "기관": -201632,
+     "개인": -338766
+    },
+    "estimate": [
+     {
+      "time": "09:30",
+      "frgn": 14000,
+      "orgn": 0,
+      "slot": "1"
+     },
+     {
+      "time": "10:00",
+      "frgn": 88000,
+      "orgn": 1000,
+      "slot": "2"
+     },
+     {
+      "time": "11:20",
+      "frgn": 303000,
+      "orgn": 22000,
+      "slot": "3"
+     },
+     {
+      "time": "13:20",
+      "frgn": 305000,
+      "orgn": 55000,
+      "slot": "4"
+     },
+     {
+      "time": "14:30",
+      "frgn": 395000,
+      "orgn": 66000,
+      "slot": "5"
+     }
+    ],
+    "daily_ok": true,
+    "estimate_ok": true
+   },
+   "disclosures": [],
+   "context": {
+    "sector": "IT 서비스",
+    "momentum": {
+     "cell": "강세·안정",
+     "ret5": -1.0,
+     "ret20": 25.1,
+     "ret60": 102.1,
+     "from_high": -15.0,
+     "rsi": 55.6,
+     "above_ma60": true,
+     "aligned": true,
+     "ma60_rising": true
+    },
+    "recent_disclosures": [
+     {
+      "date": "20261204",
+      "title": "주식등의대량보유상황보고서(약식)",
+      "rcp_no": "20261204000350",
+      "category": "기타",
+      "tone": "neutral"
+     }
+    ],
+    "disclosure_summary": {
+     "tags": [],
+     "neg": [],
+     "risk": false,
+     "text": "—"
+    }
+   },
+   "scores": {
+    "app_composite": null,
+    "app_notes": [],
+    "swing_check": {
+     "total": 38,
+     "max": 80,
+     "parts": {
+      "수급": 10,
+      "신호": 0,
+      "추세": 14,
+      "가격부담": 14,
+      "재무": null
+     },
+     "penalties": {
+      "등락": 6,
+      "RSI": 0,
+      "볼린저": 0
+     },
+     "notes": [
+      "재무 데이터가 비어 있어 재무 항목을 점수에서 제외 (80점 만점)"
+     ]
+    }
+   },
+   "data_issues": [
+    "재무비율 조회 실패"
+   ]
+  },
+  {
+   "code": "027360",
+   "name": "아주IB투자",
+   "sources": [
+    "순매수 상위 9위"
+   ],
+   "ranking": {
+    "buy_rank": 9,
+    "foreign_net": -939000.0,
+    "inst_net": 1366000.0,
+    "volume_rank": null
+   },
+   "price": {
+    "current": 3575.0,
+    "change_pct": 9.16,
+    "per": 51.81,
+    "pbr": 1.61,
+    "eps": 69.0,
+    "bps": 2227.0,
+    "mktcap_eok": 4331.0,
+    "w52_high": 19950.0,
+    "w52_low": 2160.0
+   },
+   "risk_flags": [],
+   "technical": {
+    "transition": true,
+    "trend": "하락추세 속 단기 반등 시도",
+    "rsi": 78.5,
+    "aligned": false,
+    "volume_surge": true,
+    "momentum_20d": true,
+    "vcp": true,
+    "bb_upper": 3600.347665950264,
+    "bb_mid": 2820.25,
+    "bb_lower": 2040.152334049736,
+    "to_upper_pct": 0.7090256209864032,
+    "vs_mid_pct": 26.76181189610851
+   },
+   "structure": {
+    "session_date": "2026-12-10",
+    "prev_close": 3275.0,
+    "prev_high": 3420.0,
+    "open": 3375.0,
+    "high": 3640.0,
+    "low": 3305.0,
+    "gap_pct": 3.053435114503822,
+    "range_pos_pct": 80.59701492537313,
+    "vs_prev_high_pct": 4.532163742690054,
+    "vwap": 3492.66,
+    "vs_vwap_pct": 2.3575154753110894,
+    "high20": 3640.0,
+    "low20": 2250.0,
+    "from_high20_pct": -1.7857142857142905,
+    "from_low20_pct": 58.88888888888888
+   },
+   "volume": {
+    "today": 11029058.0,
+    "prev_day": 3230132.0,
+    "vs_prev_pct": 341.44,
+    "avg5": 2974348.4,
+    "avg20": 3723943.65,
+    "vs_avg20_x": 2.961660818900952
+   },
+   "financial": null,
+   "flow": {
+    "daily_asof": "2026-12-10",
+    "streak": {
+     "외국인": -2,
+     "기관": 3,
+     "개인": -1
+    },
+    "sum5": {
+     "외국인": -2389481,
+     "기관": 3755033,
+     "개인": -1354776
+    },
+    "estimate": [
+     {
+      "time": "09:30",
+      "frgn": -9000,
+      "orgn": 0,
+      "slot": "1"
+     },
+     {
+      "time": "10:00",
+      "frgn": -2000,
+      "orgn": 6000,
+      "slot": "2"
+     },
+     {
+      "time": "11:20",
+      "frgn": 82000,
+      "orgn": 268000,
+      "slot": "3"
+     },
+     {
+      "time": "13:20",
+      "frgn": -594000,
+      "orgn": 966000,
+      "slot": "4"
+     },
+     {
+      "time": "14:30",
+      "frgn": -939000,
+      "orgn": 1366000,
+      "slot": "5"
+     }
+    ],
+    "daily_ok": true,
+    "estimate_ok": true
+   },
+   "disclosures": [],
+   "context": {
+    "sector": "금융",
+    "momentum": {
+     "cell": "강세·과열",
+     "ret5": 6.4,
+     "ret20": 45.3,
+     "ret60": 10.0,
+     "from_high": -24.1,
+     "rsi": 78.5,
+     "above_ma60": true,
+     "aligned": false,
+     "ma60_rising": true
+    },
+    "recent_disclosures": [],
+    "disclosure_summary": {
+     "tags": [],
+     "neg": [],
+     "risk": false,
+     "text": "—"
+    }
+   },
+   "scores": {
+    "app_composite": null,
+    "app_notes": [],
+    "swing_check": {
+     "total": 34,
+     "max": 80,
+     "parts": {
+      "수급": 10,
+      "신호": 20,
+      "추세": 0,
+      "가격부담": 4,
+      "재무": null
+     },
+     "penalties": {
+      "등락": 6,
+      "RSI": 5,
+      "볼린저": 5
+     },
+     "notes": [
+      "재무 데이터가 비어 있어 재무 항목을 점수에서 제외 (80점 만점)"
+     ]
+    }
+   },
+   "data_issues": [
+    "재무비율 조회 실패"
+   ]
+  },
+  {
+   "code": "125490",
+   "name": "한라캐스트",
+   "sources": [
+    "순매수 상위 10위",
+    "거래량 상위 7위"
+   ],
+   "ranking": {
+    "buy_rank": 10,
+    "foreign_net": 340000.0,
+    "inst_net": 67000.0,
+    "volume_rank": 7
+   },
+   "price": {
+    "current": 15060.0,
+    "change_pct": 23.54,
+    "per": 128.72,
+    "pbr": 5.21,
+    "eps": 117.0,
+    "bps": 2892.0,
+    "mktcap_eok": 5497.0,
+    "w52_high": 25350.0,
+    "w52_low": 6060.0
+   },
+   "risk_flags": [],
+   "technical": {
+    "transition": false,
+    "trend": "상승추세 · 단기 과열",
+    "rsi": 78.0,
+    "aligned": true,
+    "volume_surge": true,
+    "momentum_20d": true,
+    "vcp": false,
+    "bb_upper": 15002.196217463468,
+    "bb_mid": 11578.5,
+    "bb_lower": 8154.803782536532,
+    "to_upper_pct": -0.38382325721468824,
+    "vs_mid_pct": 30.068661743749182
+   },
+   "structure": {
+    "session_date": "2026-12-10",
+    "prev_close": 12190.0,
+    "prev_high": 12590.0,
+    "open": 12590.0,
+    "high": 15120.0,
+    "low": 12550.0,
+    "gap_pct": 3.281378178835115,
+    "range_pos_pct": 97.66536964980544,
+    "vs_prev_high_pct": 19.618745035742656,
+    "vwap": 14391.32,
+    "vs_vwap_pct": 4.646411864929689,
+    "high20": 15120.0,
+    "low20": 8900.0,
+    "from_high20_pct": -0.3968253968253954,
+    "from_low20_pct": 69.21348314606742
+   },
+   "volume": {
+    "today": 15059537.0,
+    "prev_day": 1518300.0,
+    "vs_prev_pct": 991.87,
+    "avg5": 1524707.4,
+    "avg20": 1697912.35,
+    "vs_avg20_x": 8.869443113479916
+   },
+   "financial": null,
+   "flow": {
+    "daily_asof": "2026-12-10",
+    "streak": {
+     "외국인": 2,
+     "기관": 2,
+     "개인": -1
+    },
+    "sum5": {
+     "외국인": 809312,
+     "기관": -540816,
+     "개인": 57851
+    },
+    "estimate": [
+     {
+      "time": "09:30",
+      "frgn": 178000,
+      "orgn": 0,
+      "slot": "1"
+     },
+     {
+      "time": "10:00",
+      "frgn": 352000,
+      "orgn": 57000,
+      "slot": "2"
+     },
+     {
+      "time": "11:20",
+      "frgn": 314000,
+      "orgn": 45000,
+      "slot": "3"
+     },
+     {
+      "time": "13:20",
+      "frgn": 400000,
+      "orgn": 52000,
+      "slot": "4"
+     },
+     {
+      "time": "14:30",
+      "frgn": 340000,
+      "orgn": 67000,
+      "slot": "5"
+     }
+    ],
+    "daily_ok": true,
+    "estimate_ok": true
+   },
+   "disclosures": [],
+   "context": {
+    "sector": "운송장비·부품",
+    "momentum": {
+     "cell": "강세·과열",
+     "ret5": 8.4,
+     "ret20": 54.1,
+     "ret60": 41.9,
+     "from_high": -0.4,
+     "rsi": 78.0,
+     "above_ma60": true,
+     "aligned": true,
+     "ma60_rising": true
+    },
+    "recent_disclosures": [],
+    "disclosure_summary": {
+     "tags": [],
+     "neg": [],
+     "risk": false,
+     "text": "—"
+    }
+   },
+   "scores": {
+    "app_composite": null,
+    "app_notes": [],
+    "swing_check": {
+     "total": 40,
+     "max": 80,
+     "parts": {
+      "수급": 20,
+      "신호": 0,
+      "추세": 20,
+      "가격부담": 0,
+      "재무": null
+     },
+     "penalties": {
+      "등락": 10,
+      "RSI": 5,
+      "볼린저": 5
+     },
+     "notes": [
+      "재무 데이터가 비어 있어 재무 항목을 점수에서 제외 (80점 만점)"
+     ]
+    }
+   },
+   "data_issues": [
+    "재무비율 조회 실패"
+   ]
+  },
+  {
+   "code": "316140",
+   "name": "우리금융지주",
+   "sources": [
+    "신호 추적(2026-12-08 전환신호)"
+   ],
+   "ranking": {
+    "buy_rank": null,
+    "foreign_net": null,
+    "inst_net": null,
+    "volume_rank": null
+   },
+   "price": {
+    "current": 32800.0,
+    "change_pct": -1.94,
+    "per": 7.77,
+    "pbr": 0.67,
+    "eps": 4221.0,
+    "bps": 49068.0,
+    "mktcap_eok": 241647.0,
+    "w52_high": 41500.0,
+    "w52_low": 27000.0
+   },
+   "risk_flags": [],
+   "technical": {
+    "transition": false,
+    "trend": "하락추세 속 단기 반등 시도",
+    "rsi": 59.2,
+    "aligned": false,
+    "volume_surge": true,
+    "momentum_20d": true,
+    "vcp": false,
+    "bb_upper": 33504.714887074704,
+    "bb_mid": 31892.5,
+    "bb_lower": 30280.285112925296,
+    "to_upper_pct": 2.148520997178971,
+    "vs_mid_pct": 2.845496590107399
+   },
+   "structure": {
+    "session_date": "2026-12-10",
+    "prev_close": 33450.0,
+    "prev_high": 33900.0,
+    "open": 33500.0,
+    "high": 33750.0,
+    "low": 32600.0,
+    "gap_pct": 0.1494768310911887,
+    "range_pos_pct": 17.391304347826086,
+    "vs_prev_high_pct": -3.2448377581120957,
+    "vwap": 32756.31,
+    "vs_vwap_pct": 0.13337888180933177,
+    "high20": 33900.0,
+    "low20": 30225.0,
+    "from_high20_pct": -3.2448377581120957,
+    "from_low20_pct": 8.519437551695619
+   },
+   "volume": {
+    "today": 3458844.0,
+    "prev_day": 2054880.0,
+    "vs_prev_pct": 168.32,
+    "avg5": 1846010.0,
+    "avg20": 1715493.35,
+    "vs_avg20_x": 2.0162386522804066
+   },
+   "financial": null,
+   "flow": {
+    "daily_asof": "2026-12-10",
+    "streak": {
+     "외국인": 1,
+     "기관": -1,
+     "개인": 1
+    },
+    "sum5": {
+     "외국인": 474262,
+     "기관": 20765,
+     "개인": -482210
+    },
+    "estimate": [
+     {
+      "time": "09:30",
+      "frgn": -30000,
+      "orgn": 0,
+      "slot": "1"
+     },
+     {
+      "time": "10:00",
+      "frgn": -96000,
+      "orgn": 2000,
+      "slot": "2"
+     },
+     {
+      "time": "11:20",
+      "frgn": -126000,
+      "orgn": -15000,
+      "slot": "3"
+     },
+     {
+      "time": "13:20",
+      "frgn": -123000,
+      "orgn": -204000,
+      "slot": "4"
+     },
+     {
+      "time": "14:30",
+      "frgn": -110000,
+      "orgn": -408000,
+      "slot": "5"
+     }
+    ],
+    "daily_ok": true,
+    "estimate_ok": true
+   },
+   "disclosures": [],
+   "context": {
+    "sector": "금융",
+    "momentum": {
+     "cell": "약세",
+     "ret5": 3.0,
+     "ret20": 4.0,
+     "ret60": -6.6,
+     "from_high": -11.5,
+     "rsi": 59.2,
+     "above_ma60": true,
+     "aligned": false,
+     "ma60_rising": false
+    },
+    "recent_disclosures": [
+     {
+      "date": "20261210",
+      "title": "증권발행실적보고서",
+      "rcp_no": "20261210000353",
+      "category": "기타",
+      "tone": "neutral"
+     },
+     {
+      "date": "20261209",
+      "title": "투자설명서(일괄신고)",
+      "rcp_no": "20261209000354",
+      "category": "기타",
+      "tone": "neutral"
+     },
+     {
+      "date": "20261209",
+      "title": "일괄신고추가서류",
+      "rcp_no": "20261209000343",
+      "category": "기타",
+      "tone": "neutral"
+     },
+     {
+      "date": "20261204",
+      "title": "증권발행실적보고서",
+      "rcp_no": "20261204000435",
+      "category": "기타",
+      "tone": "neutral"
+     },
+     {
+      "date": "20261203",
+      "title": "투자설명서(일괄신고)",
+      "rcp_no": "20261203000372",
+      "category": "기타",
+      "tone": "neutral"
+     },
+     {
+      "date": "20261203",
+      "title": "일괄신고추가서류",
+      "rcp_no": "20261203000367",
+      "category": "기타",
+      "tone": "neutral"
+     }
+    ],
+    "disclosure_summary": {
+     "tags": [],
+     "neg": [],
+     "risk": false,
+     "text": "—"
+    }
+   },
+   "scores": {
+    "app_composite": null,
+    "app_notes": [],
+    "swing_check": {
      "total": 20,
      "max": 80,
      "parts": {
@@ -779,10 +2056,10 @@
    ]
   },
   {
-   "code": "064400",
-   "name": "LG씨엔에스",
+   "code": "027050",
+   "name": "코리아나",
    "sources": [
-    "신호 추적(2026-12-03 전환신호)"
+    "신호 추적(2026-12-08 전환신호)"
    ],
    "ranking": {
     "buy_rank": null,
@@ -791,110 +2068,146 @@
     "volume_rank": null
    },
    "price": {
-    "current": 92100.0,
-    "change_pct": 0.0,
-    "per": 20.25,
-    "pbr": 3.04,
-    "eps": 4549.0,
-    "bps": 30270.0,
-    "mktcap_eok": 89232.0,
-    "w52_high": 153300.0,
-    "w52_low": 55400.0
+    "current": 1431.0,
+    "change_pct": -0.21,
+    "per": -7.38,
+    "pbr": 0.55,
+    "eps": -194.0,
+    "bps": 2600.0,
+    "mktcap_eok": 572.0,
+    "w52_high": 2625.0,
+    "w52_low": 1123.0
    },
    "risk_flags": [],
    "technical": {
     "transition": false,
     "trend": "상승추세 진행중",
-    "rsi": 68.4,
+    "rsi": 61.1,
     "aligned": true,
     "volume_surge": false,
     "momentum_20d": true,
     "vcp": false,
-    "bb_upper": 95878.45805380226,
-    "bb_mid": 77545.0,
-    "bb_lower": 59211.54194619774,
-    "to_upper_pct": 4.102560319003534,
-    "vs_mid_pct": 18.769746598749105
+    "bb_upper": 1468.3459554318931,
+    "bb_mid": 1297.7,
+    "bb_lower": 1127.054044568107,
+    "to_upper_pct": 2.609780253801053,
+    "vs_mid_pct": 10.272019727209681
    },
    "structure": {
     "session_date": "2026-12-10",
-    "prev_close": 92100.0,
-    "prev_high": 93400.0,
-    "open": 92100.0,
-    "high": 92100.0,
-    "low": 92100.0,
-    "gap_pct": 0.0,
-    "range_pos_pct": null,
-    "vs_prev_high_pct": -1.3918629550321193,
-    "vwap": null,
-    "vs_vwap_pct": null,
-    "high20": 98700.0,
-    "low20": 60500.0,
-    "from_high20_pct": -6.686930091185406,
-    "from_low20_pct": 52.231404958677686
+    "prev_close": 1434.0,
+    "prev_high": 1500.0,
+    "open": 1477.0,
+    "high": 1477.0,
+    "low": 1405.0,
+    "gap_pct": 2.998605299860535,
+    "range_pos_pct": 36.11111111111111,
+    "vs_prev_high_pct": -4.600000000000004,
+    "vwap": 1424.2,
+    "vs_vwap_pct": 0.4774610307541005,
+    "high20": 1671.0,
+    "low20": 1183.0,
+    "from_high20_pct": -14.362657091561937,
+    "from_low20_pct": 20.963651732882504
    },
    "volume": {
-    "today": null,
-    "prev_day": 2675939.0,
-    "vs_prev_pct": null,
-    "avg5": 4466819.6,
-    "avg20": 1786777.25,
-    "vs_avg20_x": null
+    "today": 225810.0,
+    "prev_day": 428714.0,
+    "vs_prev_pct": 52.67,
+    "avg5": 1251723.8,
+    "avg20": 965538.75,
+    "vs_avg20_x": 0.23386943299789884
    },
    "financial": null,
    "flow": {
-    "daily_asof": "2026-12-09",
+    "daily_asof": "2026-12-10",
     "streak": {
-     "외국인": -4,
-     "기관": 5,
-     "개인": -2
+     "외국인": 4,
+     "기관": 0,
+     "개인": -4
     },
     "sum5": {
-     "외국인": -230901,
-     "기관": 1464639,
-     "개인": -1289326
+     "외국인": 46115,
+     "기관": 0,
+     "개인": -906334
     },
-    "estimate": [],
+    "estimate": [
+     {
+      "time": "09:30",
+      "frgn": 11000,
+      "orgn": 0,
+      "slot": "1"
+     },
+     {
+      "time": "10:00",
+      "frgn": 14000,
+      "orgn": 0,
+      "slot": "2"
+     },
+     {
+      "time": "11:20",
+      "frgn": 9000,
+      "orgn": 0,
+      "slot": "3"
+     },
+     {
+      "time": "13:20",
+      "frgn": 12000,
+      "orgn": 0,
+      "slot": "4"
+     },
+     {
+      "time": "14:30",
+      "frgn": 14000,
+      "orgn": 0,
+      "slot": "5"
+     }
+    ],
     "daily_ok": true,
     "estimate_ok": true
    },
    "disclosures": [],
    "context": {
-    "sector": "IT 서비스",
+    "sector": "화학",
     "momentum": {
-     "cell": "강세·안정",
-     "ret5": 1.4,
-     "ret20": 22.1,
-     "ret60": 28.1,
-     "from_high": -6.7,
-     "rsi": 68.4,
+     "cell": "약세·급반등",
+     "ret5": 10.3,
+     "ret20": 15.6,
+     "ret60": 7.6,
+     "from_high": -16.6,
+     "rsi": 61.1,
      "above_ma60": true,
      "aligned": true,
      "ma60_rising": true
     },
     "recent_disclosures": [
      {
-      "date": "20261207",
-      "title": "단일판매ㆍ공급계약체결",
-      "rcp_no": "20261207800394",
-      "category": "수주·공급계약",
-      "tone": "pos"
+      "date": "20261210",
+      "title": "주주명부폐쇄기간또는기준일설정",
+      "rcp_no": "20261210900876",
+      "category": "기타",
+      "tone": "neutral"
      },
      {
-      "date": "20261203",
+      "date": "20261210",
       "title": "임원ㆍ주요주주특정증권등소유상황보고서",
-      "rcp_no": "20261203000175",
+      "rcp_no": "20261210000647",
+      "category": "기타",
+      "tone": "neutral"
+     },
+     {
+      "date": "20261210",
+      "title": "주식등의대량보유상황보고서(일반)",
+      "rcp_no": "20261210000584",
       "category": "기타",
       "tone": "neutral"
      }
     ],
     "disclosure_summary": {
-     "tags": [
-      "수주·공급계약"
-     ],
+     "tags": [],
      "neg": [],
      "risk": false,
-     "text": "수주·공급계약"
+     "text": "—"
     }
    },
    "scores": {
@@ -925,10 +2238,10 @@
    ]
   },
   {
-   "code": "006360",
-   "name": "GS건설",
+   "code": "004990",
+   "name": "롯데지주",
    "sources": [
-    "신호 추적(2026-12-03 전환신호)"
+    "신호 추적(2026-12-08 전환신호)"
    ],
    "ranking": {
     "buy_rank": null,
@@ -937,138 +2250,313 @@
     "volume_rank": null
    },
    "price": {
-    "current": 32100.0,
-    "change_pct": 0.0,
-    "per": 29.92,
-    "pbr": 0.57,
-    "eps": 1073.0,
-    "bps": 56462.0,
-    "mktcap_eok": 27472.0,
-    "w52_high": 44850.0,
-    "w52_low": 18220.0
+    "current": 27800.0,
+    "change_pct": -1.42,
+    "per": -4.54,
+    "pbr": 0.35,
+    "eps": -6125.0,
+    "bps": 79142.0,
+    "mktcap_eok": 27707.0,
+    "w52_high": 39600.0,
+    "w52_low": 20950.0
    },
    "risk_flags": [],
    "technical": {
     "transition": false,
-    "trend": "하락추세 속 단기 반등 시도",
-    "rsi": 62.5,
-    "aligned": false,
+    "trend": "상승추세 · 단기 과열",
+    "rsi": 73.7,
+    "aligned": true,
     "volume_surge": false,
     "momentum_20d": true,
     "vcp": false,
-    "bb_upper": 34541.341457677074,
-    "bb_mid": 29442.5,
-    "bb_lower": 24343.658542322923,
-    "to_upper_pct": 7.605425101797736,
-    "vs_mid_pct": 9.026067759191637
+    "bb_upper": 27471.66422240873,
+    "bb_mid": 23202.5,
+    "bb_lower": 18933.33577759127,
+    "to_upper_pct": -1.1810639481700358,
+    "vs_mid_pct": 19.81467514276478
    },
    "structure": {
     "session_date": "2026-12-10",
-    "prev_close": 32100.0,
-    "prev_high": 32650.0,
-    "open": 32100.0,
-    "high": 32100.0,
-    "low": 32100.0,
-    "gap_pct": 0.0,
-    "range_pos_pct": null,
-    "vs_prev_high_pct": -1.6845329249617125,
-    "vwap": null,
-    "vs_vwap_pct": null,
-    "high20": 33600.0,
-    "low20": 23800.0,
-    "from_high20_pct": -4.46428571428571,
-    "from_low20_pct": 34.873949579831944
+    "prev_close": 28200.0,
+    "prev_high": 28600.0,
+    "open": 27900.0,
+    "high": 28200.0,
+    "low": 27300.0,
+    "gap_pct": -1.0638297872340385,
+    "range_pos_pct": 55.55555555555556,
+    "vs_prev_high_pct": -2.7972027972028024,
+    "vwap": 27681.72,
+    "vs_vwap_pct": 0.42728558774527414,
+    "high20": 28600.0,
+    "low20": 21100.0,
+    "from_high20_pct": -2.7972027972028024,
+    "from_low20_pct": 31.753554502369674
    },
    "volume": {
-    "today": null,
-    "prev_day": 521975.0,
-    "vs_prev_pct": null,
-    "avg5": 1384497.4,
-    "avg20": 1163437.1,
-    "vs_avg20_x": null
+    "today": 544641.0,
+    "prev_day": 769723.0,
+    "vs_prev_pct": 70.76,
+    "avg5": 624217.4,
+    "avg20": 432139.75,
+    "vs_avg20_x": 1.260335342907011
    },
    "financial": null,
    "flow": {
-    "daily_asof": "2026-12-09",
+    "daily_asof": "2026-12-10",
     "streak": {
-     "외국인": -3,
-     "기관": 5,
-     "개인": -1
+     "외국인": 1,
+     "기관": -1,
+     "개인": -7
     },
     "sum5": {
-     "외국인": 827461,
-     "기관": 671084,
-     "개인": -1496374
+     "외국인": 50682,
+     "기관": 901333,
+     "개인": -937319
     },
-    "estimate": [],
+    "estimate": [
+     {
+      "time": "09:30",
+      "frgn": 53000,
+      "orgn": 0,
+      "slot": "1"
+     },
+     {
+      "time": "10:00",
+      "frgn": 66000,
+      "orgn": -10000,
+      "slot": "2"
+     },
+     {
+      "time": "11:20",
+      "frgn": 93000,
+      "orgn": -26000,
+      "slot": "3"
+     },
+     {
+      "time": "13:20",
+      "frgn": 101000,
+      "orgn": -23000,
+      "slot": "4"
+     },
+     {
+      "time": "14:30",
+      "frgn": 114000,
+      "orgn": -21000,
+      "slot": "5"
+     }
+    ],
     "daily_ok": true,
     "estimate_ok": true
    },
    "disclosures": [],
    "context": {
-    "sector": "건설",
+    "sector": "금융",
     "momentum": {
-     "cell": "약세",
-     "ret5": 1.1,
-     "ret20": 6.3,
-     "ret60": -16.6,
-     "from_high": -18.4,
-     "rsi": 62.5,
+     "cell": "강세·과열",
+     "ret5": 21.4,
+     "ret20": 26.9,
+     "ret60": 11.0,
+     "from_high": -2.8,
+     "rsi": 73.7,
      "above_ma60": true,
-     "aligned": false,
-     "ma60_rising": false
+     "aligned": true,
+     "ma60_rising": true
     },
     "recent_disclosures": [
      {
-      "date": "20261208",
-      "title": "투자판단관련주요경영사항",
-      "rcp_no": "20261208800661",
+      "date": "20261210",
+      "title": "투자판단관련주요경영사항(자회사의 주요경영사항)",
+      "rcp_no": "20261210800982",
       "category": "기타",
       "tone": "neutral"
      },
      {
       "date": "20261208",
-      "title": "[기재정정]단일판매ㆍ공급계약체결",
-      "rcp_no": "20261208800424",
-      "category": "수주·공급계약",
-      "tone": "pos"
-     },
-     {
-      "date": "20261207",
-      "title": "주식등의대량보유상황보고서(일반)",
-      "rcp_no": "20261207000325",
+      "title": "[기재정정]타인에대한채무보증결정(자회사의 주요경영사항)",
+      "rcp_no": "20261208800597",
       "category": "기타",
       "tone": "neutral"
      },
      {
-      "date": "20261207",
-      "title": "투자판단관련주요경영사항",
-      "rcp_no": "20261207800415",
+      "date": "20261203",
+      "title": "최대주주등소유주식변동신고서",
+      "rcp_no": "20261203800592",
       "category": "기타",
       "tone": "neutral"
      },
      {
-      "date": "20261207",
-      "title": "투자판단관련주요경영사항",
-      "rcp_no": "20261207800318",
-      "category": "기타",
-      "tone": "neutral"
-     },
-     {
-      "date": "20261207",
-      "title": "투자판단관련주요경영사항",
-      "rcp_no": "20261207800311",
+      "date": "20261203",
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcp_no": "20261203000364",
       "category": "기타",
       "tone": "neutral"
      }
     ],
     "disclosure_summary": {
-     "tags": [
-      "수주·공급계약"
-     ],
+     "tags": [],
      "neg": [],
      "risk": false,
-     "text": "수주·공급계약"
+     "text": "—"
+    }
+   },
+   "scores": {
+    "app_composite": null,
+    "app_notes": [],
+    "swing_check": {
+     "total": 30,
+     "max": 80,
+     "parts": {
+      "수급": 0,
+      "신호": 0,
+      "추세": 20,
+      "가격부담": 10,
+      "재무": null
+     },
+     "penalties": {
+      "등락": 0,
+      "RSI": 5,
+      "볼린저": 5
+     },
+     "notes": [
+      "재무 데이터가 비어 있어 재무 항목을 점수에서 제외 (80점 만점)"
+     ]
+    }
+   },
+   "data_issues": [
+    "재무비율 조회 실패"
+   ]
+  },
+  {
+   "code": "253590",
+   "name": "네오셈",
+   "sources": [
+    "신호 추적(2026-12-04 전환신호)"
+   ],
+   "ranking": {
+    "buy_rank": null,
+    "foreign_net": null,
+    "inst_net": null,
+    "volume_rank": null
+   },
+   "price": {
+    "current": 12160.0,
+    "change_pct": -0.57,
+    "per": 99.67,
+    "pbr": 4.34,
+    "eps": 122.0,
+    "bps": 2805.0,
+    "mktcap_eok": 5334.0,
+    "w52_high": 21400.0,
+    "w52_low": 6700.0
+   },
+   "risk_flags": [],
+   "technical": {
+    "transition": false,
+    "trend": "하락추세 속 단기 반등 시도",
+    "rsi": 59.5,
+    "aligned": false,
+    "volume_surge": true,
+    "momentum_20d": false,
+    "vcp": false,
+    "bb_upper": 14729.067076179124,
+    "bb_mid": 12276.5,
+    "bb_lower": 9823.932923820876,
+    "to_upper_pct": 21.127196350157273,
+    "vs_mid_pct": -0.948967539608192
+   },
+   "structure": {
+    "session_date": "2026-12-10",
+    "prev_close": 12230.0,
+    "prev_high": 12260.0,
+    "open": 12750.0,
+    "high": 13150.0,
+    "low": 11700.0,
+    "gap_pct": 4.251839738348329,
+    "range_pos_pct": 31.724137931034484,
+    "vs_prev_high_pct": -0.815660685154973,
+    "vwap": 12156.57,
+    "vs_vwap_pct": 0.028215195569147866,
+    "high20": 17050.0,
+    "low20": 10470.0,
+    "from_high20_pct": -28.680351906158354,
+    "from_low20_pct": 16.14135625596944
+   },
+   "volume": {
+    "today": 2995962.0,
+    "prev_day": 445450.0,
+    "vs_prev_pct": 672.57,
+    "avg5": 1500414.6,
+    "avg20": 1395867.35,
+    "vs_avg20_x": 2.1463085299616758
+   },
+   "financial": null,
+   "flow": {
+    "daily_asof": "2026-12-10",
+    "streak": {
+     "외국인": 2,
+     "기관": -4,
+     "개인": 1
+    },
+    "sum5": {
+     "외국인": 1043214,
+     "기관": -1304068,
+     "개인": 339710
+    },
+    "estimate": [
+     {
+      "time": "09:30",
+      "frgn": 36000,
+      "orgn": 0,
+      "slot": "1"
+     },
+     {
+      "time": "10:00",
+      "frgn": 14000,
+      "orgn": 0,
+      "slot": "2"
+     },
+     {
+      "time": "11:20",
+      "frgn": -101000,
+      "orgn": -48000,
+      "slot": "3"
+     },
+     {
+      "time": "13:20",
+      "frgn": -22000,
+      "orgn": -366000,
+      "slot": "4"
+     },
+     {
+      "time": "14:30",
+      "frgn": 118000,
+      "orgn": -502000,
+      "slot": "5"
+     }
+    ],
+    "daily_ok": true,
+    "estimate_ok": true
+   },
+   "disclosures": [],
+   "context": {
+    "sector": "기계·장비",
+    "momentum": {
+     "cell": "약세",
+     "ret5": -5.5,
+     "ret20": -24.6,
+     "ret60": 5.4,
+     "from_high": -35.9,
+     "rsi": 59.5,
+     "above_ma60": false,
+     "aligned": false,
+     "ma60_rising": true
+    },
+    "recent_disclosures": [],
+    "disclosure_summary": {
+     "tags": [],
+     "neg": [],
+     "risk": false,
+     "text": "—"
     }
    },
    "scores": {
@@ -1087,136 +2575,6 @@
      "penalties": {
       "등락": 0,
       "RSI": 0,
-      "볼린저": 0
-     },
-     "notes": [
-      "재무 데이터가 비어 있어 재무 항목을 점수에서 제외 (80점 만점)"
-     ]
-    }
-   },
-   "data_issues": [
-    "재무비율 조회 실패"
-   ]
-  },
-  {
-   "code": "006340",
-   "name": "대원전선",
-   "sources": [
-    "신호 추적(2026-12-03 전환신호)",
-    "신호 추적(2026-12-03 거래량·수급 동시)"
-   ],
-   "ranking": {
-    "buy_rank": null,
-    "foreign_net": null,
-    "inst_net": null,
-    "volume_rank": null
-   },
-   "price": {
-    "current": 11360.0,
-    "change_pct": 0.0,
-    "per": 100.53,
-    "pbr": 7.44,
-    "eps": 113.0,
-    "bps": 1527.0,
-    "mktcap_eok": 8908.0,
-    "w52_high": 20300.0,
-    "w52_low": 3435.0
-   },
-   "risk_flags": [],
-   "technical": {
-    "transition": false,
-    "trend": "하락추세 속 단기 반등 시도",
-    "rsi": 73.2,
-    "aligned": false,
-    "volume_surge": false,
-    "momentum_20d": true,
-    "vcp": false,
-    "bb_upper": 12470.382083720107,
-    "bb_mid": 9069.5,
-    "bb_lower": 5668.617916279893,
-    "to_upper_pct": 9.774490173592486,
-    "vs_mid_pct": 25.254975467225304
-   },
-   "structure": {
-    "session_date": "2026-12-10",
-    "prev_close": 11360.0,
-    "prev_high": 11650.0,
-    "open": 11360.0,
-    "high": 11360.0,
-    "low": 11360.0,
-    "gap_pct": 0.0,
-    "range_pos_pct": null,
-    "vs_prev_high_pct": -2.489270386266096,
-    "vwap": null,
-    "vs_vwap_pct": null,
-    "high20": 12390.0,
-    "low20": 7160.0,
-    "from_high20_pct": -8.313155770782888,
-    "from_low20_pct": 58.65921787709498
-   },
-   "volume": {
-    "today": null,
-    "prev_day": 3442857.0,
-    "vs_prev_pct": null,
-    "avg5": 10651268.2,
-    "avg20": 4818608.35,
-    "vs_avg20_x": null
-   },
-   "financial": null,
-   "flow": {
-    "daily_asof": "2026-12-09",
-    "streak": {
-     "외국인": -3,
-     "기관": 6,
-     "개인": -1
-    },
-    "sum5": {
-     "외국인": -411357,
-     "기관": 1852643,
-     "개인": -1330275
-    },
-    "estimate": [],
-    "daily_ok": true,
-    "estimate_ok": true
-   },
-   "disclosures": [],
-   "context": {
-    "sector": "전기·전자",
-    "momentum": {
-     "cell": "약세",
-     "ret5": -2.7,
-     "ret20": 33.8,
-     "ret60": -13.9,
-     "from_high": -30.6,
-     "rsi": 73.2,
-     "above_ma60": true,
-     "aligned": false,
-     "ma60_rising": false
-    },
-    "recent_disclosures": [],
-    "disclosure_summary": {
-     "tags": [],
-     "neg": [],
-     "risk": false,
-     "text": "—"
-    }
-   },
-   "scores": {
-    "app_composite": null,
-    "app_notes": [],
-    "swing_check": {
-     "total": 15,
-     "max": 80,
-     "parts": {
-      "수급": 0,
-      "신호": 0,
-      "추세": 0,
-      "가격부담": 15,
-      "재무": null
-     },
-     "penalties": {
-      "등락": 0,
-      "RSI": 5,
       "볼린저": 0
      },
      "notes": [
