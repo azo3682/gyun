@@ -1,25 +1,63 @@
 {
-  "checked_at": "2026-12-16T10:32:22+09:00",
+  "checked_at": "2026-12-16T20:58:35+09:00",
   "kept": [],
-  "excluded": [],
-  "new_candidates": [
+  "excluded": [
     {
-      "stock_code": "052400",
-      "stock_name": "코나아이",
+      "stock_code": "025560",
+      "stock_name": "미래산업",
       "tech": {
-        "정배열": true,
+        "정배열": false,
         "거래량급증": true,
         "20일모멘텀": true,
-        "RSI과열아님": false,
+        "RSI과열아님": true,
         "변동성수축(VCP)": false,
-        "RSI값": 86.7
+        "RSI값": 69.8
       },
       "transition": true,
       "passed": 3,
       "total": 5,
       "risky_disclosures": [],
-      "current_price": 35300.0,
-      "day_pct": 1.73
+      "current_price": 6200.0,
+      "day_pct": 17.42,
+      "reason": "순매수 상위 10에서 이탈"
+    }
+  ],
+  "new_candidates": [
+    {
+      "stock_code": "281740",
+      "stock_name": "레이크머티리얼즈",
+      "tech": {
+        "정배열": true,
+        "거래량급증": true,
+        "20일모멘텀": true,
+        "RSI과열아님": true,
+        "변동성수축(VCP)": true,
+        "RSI값": 66.6
+      },
+      "transition": true,
+      "passed": 5,
+      "total": 5,
+      "risky_disclosures": [],
+      "current_price": 14070.0,
+      "day_pct": 8.06
+    },
+    {
+      "stock_code": "008970",
+      "stock_name": "KBI동양철관",
+      "tech": {
+        "정배열": false,
+        "거래량급증": true,
+        "20일모멘텀": true,
+        "RSI과열아님": false,
+        "변동성수축(VCP)": false,
+        "RSI값": 85.8
+      },
+      "transition": true,
+      "passed": 2,
+      "total": 5,
+      "risky_disclosures": [],
+      "current_price": 1461.0,
+      "day_pct": 29.98
     }
   ]
 }
