@@ -1,45 +1,25 @@
 {
-  "checked_at": "2026-12-17T01:18:54+09:00",
+  "checked_at": "2026-12-17T15:35:26+09:00",
   "kept": [],
   "excluded": [
-    {
-      "stock_code": "025560",
-      "stock_name": "미래산업",
-      "tech": {
-        "정배열": false,
-        "거래량급증": true,
-        "20일모멘텀": true,
-        "RSI과열아님": true,
-        "변동성수축(VCP)": false,
-        "RSI값": 69.8
-      },
-      "transition": true,
-      "passed": 3,
-      "total": 5,
-      "risky_disclosures": [],
-      "current_price": 6200.0,
-      "day_pct": 17.42,
-      "reason": "순매수 상위 10에서 이탈"
-    }
-  ],
-  "new_candidates": [
     {
       "stock_code": "281740",
       "stock_name": "레이크머티리얼즈",
       "tech": {
         "정배열": true,
-        "거래량급증": true,
+        "거래량급증": false,
         "20일모멘텀": true,
         "RSI과열아님": true,
         "변동성수축(VCP)": true,
-        "RSI값": 66.6
+        "RSI값": 59.0
       },
-      "transition": true,
-      "passed": 5,
+      "transition": false,
+      "passed": 4,
       "total": 5,
       "risky_disclosures": [],
-      "current_price": 14070.0,
-      "day_pct": 8.06
+      "current_price": 14010.0,
+      "day_pct": 0.43,
+      "reason": "순매수 상위 10에서 이탈"
     },
     {
       "stock_code": "008970",
@@ -50,14 +30,71 @@
         "20일모멘텀": true,
         "RSI과열아님": false,
         "변동성수축(VCP)": false,
-        "RSI값": 85.8
+        "RSI값": 81.0
+      },
+      "transition": false,
+      "passed": 2,
+      "total": 5,
+      "risky_disclosures": [],
+      "current_price": 1410.0,
+      "day_pct": -1.4,
+      "reason": "순매수 상위 10에서 이탈"
+    }
+  ],
+  "new_candidates": [
+    {
+      "stock_code": "027360",
+      "stock_name": "아주IB투자",
+      "tech": {
+        "정배열": true,
+        "거래량급증": true,
+        "20일모멘텀": true,
+        "RSI과열아님": false,
+        "변동성수축(VCP)": true,
+        "RSI값": 78.5
+      },
+      "transition": true,
+      "passed": 4,
+      "total": 5,
+      "risky_disclosures": [],
+      "current_price": 4150.0,
+      "day_pct": 3.49
+    },
+    {
+      "stock_code": "059090",
+      "stock_name": "미코",
+      "tech": {
+        "정배열": false,
+        "거래량급증": true,
+        "20일모멘텀": true,
+        "RSI과열아님": false,
+        "변동성수축(VCP)": false,
+        "RSI값": 77.1
       },
       "transition": true,
       "passed": 2,
       "total": 5,
       "risky_disclosures": [],
-      "current_price": 1461.0,
-      "day_pct": 29.98
+      "current_price": 25400.0,
+      "day_pct": 18.97
+    },
+    {
+      "stock_code": "002450",
+      "stock_name": "삼익악기",
+      "tech": {
+        "정배열": false,
+        "거래량급증": true,
+        "20일모멘텀": true,
+        "RSI과열아님": true,
+        "변동성수축(VCP)": true,
+        "RSI값": 60.7
+      },
+      "transition": true,
+      "passed": 4,
+      "total": 5,
+      "risky_disclosures": [],
+      "current_price": 1047.0,
+      "day_pct": 3.25
     }
   ]
 }
