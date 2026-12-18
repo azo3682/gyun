@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T14:52:22+09:00",
+  "checked_at": "2026-12-18T15:32:33+09:00",
   "kept": [],
   "excluded": [
     {
@@ -9,16 +9,16 @@
         "정배열": true,
         "거래량급증": false,
         "20일모멘텀": true,
-        "RSI과열아님": false,
-        "변동성수축(VCP)": false,
-        "RSI값": 70.3
+        "RSI과열아님": true,
+        "변동성수축(VCP)": true,
+        "RSI값": 69.5
       },
       "transition": false,
-      "passed": 2,
+      "passed": 4,
       "total": 5,
       "risky_disclosures": [],
-      "current_price": 3940.0,
-      "day_pct": -5.06,
+      "current_price": 3905.0,
+      "day_pct": -5.9,
       "reason": "순매수 상위 10에서 이탈"
     },
     {
@@ -30,14 +30,14 @@
         "20일모멘텀": true,
         "RSI과열아님": false,
         "변동성수축(VCP)": false,
-        "RSI값": 71.8
+        "RSI값": 73.0
       },
       "transition": true,
       "passed": 2,
       "total": 5,
       "risky_disclosures": [],
-      "current_price": 1066.0,
-      "day_pct": 1.81,
+      "current_price": 1071.0,
+      "day_pct": 2.29,
       "reason": "순매수 상위 10에서 이탈"
     },
     {
@@ -49,18 +49,36 @@
         "20일모멘텀": true,
         "RSI과열아님": false,
         "변동성수축(VCP)": false,
-        "RSI값": 74.5
+        "RSI값": 75.8
       },
       "transition": false,
       "passed": 2,
       "total": 5,
       "risky_disclosures": [],
-      "current_price": 25050.0,
-      "day_pct": -1.38,
+      "current_price": 25300.0,
+      "day_pct": -0.39,
       "reason": "순매수 상위 10에서 이탈"
     }
   ],
   "new_candidates": [
+    {
+      "stock_code": "028050",
+      "stock_name": "삼성E&A",
+      "tech": {
+        "정배열": true,
+        "거래량급증": true,
+        "20일모멘텀": true,
+        "RSI과열아님": false,
+        "변동성수축(VCP)": true,
+        "RSI값": 76.1
+      },
+      "transition": true,
+      "passed": 4,
+      "total": 5,
+      "risky_disclosures": [],
+      "current_price": 71800.0,
+      "day_pct": 4.97
+    },
     {
       "stock_code": "122350",
       "stock_name": "삼기",
@@ -70,7 +88,7 @@
         "20일모멘텀": true,
         "RSI과열아님": false,
         "변동성수축(VCP)": false,
-        "RSI값": 86.9
+        "RSI값": 87.0
       },
       "transition": true,
       "passed": 3,
