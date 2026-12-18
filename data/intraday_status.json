@@ -1,64 +1,44 @@
 {
-  "checked_at": "2026-12-17T20:55:43+09:00",
+  "checked_at": "2026-12-18T14:52:22+09:00",
   "kept": [],
   "excluded": [
     {
-      "stock_code": "281740",
-      "stock_name": "레이크머티리얼즈",
+      "stock_code": "027360",
+      "stock_name": "아주IB투자",
       "tech": {
         "정배열": true,
         "거래량급증": false,
         "20일모멘텀": true,
-        "RSI과열아님": true,
-        "변동성수축(VCP)": true,
-        "RSI값": 59.2
+        "RSI과열아님": false,
+        "변동성수축(VCP)": false,
+        "RSI값": 70.3
       },
       "transition": false,
-      "passed": 4,
+      "passed": 2,
       "total": 5,
       "risky_disclosures": [],
-      "current_price": 14050.0,
-      "day_pct": 0.72,
+      "current_price": 3940.0,
+      "day_pct": -5.06,
       "reason": "순매수 상위 10에서 이탈"
     },
     {
-      "stock_code": "008970",
-      "stock_name": "KBI동양철관",
+      "stock_code": "002450",
+      "stock_name": "삼익악기",
       "tech": {
         "정배열": false,
         "거래량급증": true,
         "20일모멘텀": true,
         "RSI과열아님": false,
         "변동성수축(VCP)": false,
-        "RSI값": 80.5
+        "RSI값": 71.8
       },
-      "transition": false,
+      "transition": true,
       "passed": 2,
       "total": 5,
       "risky_disclosures": [],
-      "current_price": 1406.0,
-      "day_pct": -1.68,
+      "current_price": 1066.0,
+      "day_pct": 1.81,
       "reason": "순매수 상위 10에서 이탈"
-    }
-  ],
-  "new_candidates": [
-    {
-      "stock_code": "027360",
-      "stock_name": "아주IB투자",
-      "tech": {
-        "정배열": true,
-        "거래량급증": true,
-        "20일모멘텀": true,
-        "RSI과열아님": false,
-        "변동성수축(VCP)": true,
-        "RSI값": 78.4
-      },
-      "transition": true,
-      "passed": 4,
-      "total": 5,
-      "risky_disclosures": [],
-      "current_price": 4140.0,
-      "day_pct": 3.24
     },
     {
       "stock_code": "059090",
@@ -69,32 +49,35 @@
         "20일모멘텀": true,
         "RSI과열아님": false,
         "변동성수축(VCP)": false,
-        "RSI값": 77.1
+        "RSI값": 74.5
       },
-      "transition": true,
+      "transition": false,
       "passed": 2,
       "total": 5,
       "risky_disclosures": [],
-      "current_price": 25400.0,
-      "day_pct": 18.97
-    },
+      "current_price": 25050.0,
+      "day_pct": -1.38,
+      "reason": "순매수 상위 10에서 이탈"
+    }
+  ],
+  "new_candidates": [
     {
-      "stock_code": "002450",
-      "stock_name": "삼익악기",
+      "stock_code": "122350",
+      "stock_name": "삼기",
       "tech": {
-        "정배열": false,
+        "정배열": true,
         "거래량급증": true,
         "20일모멘텀": true,
-        "RSI과열아님": true,
-        "변동성수축(VCP)": true,
-        "RSI값": 60.0
+        "RSI과열아님": false,
+        "변동성수축(VCP)": false,
+        "RSI값": 86.9
       },
       "transition": true,
-      "passed": 4,
+      "passed": 3,
       "total": 5,
       "risky_disclosures": [],
-      "current_price": 1045.0,
-      "day_pct": 3.06
+      "current_price": 2180.0,
+      "day_pct": 0.69
     }
   ]
 }
