@@ -1,101 +1,63 @@
 {
-  "checked_at": "2026-12-18T20:37:15+09:00",
+  "checked_at": "2026-12-21T15:13:39+09:00",
   "kept": [],
   "excluded": [
-    {
-      "stock_code": "027360",
-      "stock_name": "아주IB투자",
-      "tech": {
-        "정배열": true,
-        "거래량급증": false,
-        "20일모멘텀": true,
-        "RSI과열아님": true,
-        "변동성수축(VCP)": true,
-        "RSI값": 68.9
-      },
-      "transition": false,
-      "passed": 4,
-      "total": 5,
-      "risky_disclosures": [],
-      "current_price": 3885.0,
-      "day_pct": -6.39,
-      "reason": "순매수 상위 10에서 이탈"
-    },
-    {
-      "stock_code": "002450",
-      "stock_name": "삼익악기",
-      "tech": {
-        "정배열": false,
-        "거래량급증": true,
-        "20일모멘텀": true,
-        "RSI과열아님": false,
-        "변동성수축(VCP)": false,
-        "RSI값": 73.2
-      },
-      "transition": true,
-      "passed": 2,
-      "total": 5,
-      "risky_disclosures": [],
-      "current_price": 1072.0,
-      "day_pct": 2.39,
-      "reason": "순매수 상위 10에서 이탈"
-    },
-    {
-      "stock_code": "059090",
-      "stock_name": "미코",
-      "tech": {
-        "정배열": false,
-        "거래량급증": true,
-        "20일모멘텀": true,
-        "RSI과열아님": false,
-        "변동성수축(VCP)": false,
-        "RSI값": 76.3
-      },
-      "transition": false,
-      "passed": 2,
-      "total": 5,
-      "risky_disclosures": [],
-      "current_price": 25400.0,
-      "day_pct": 0.0,
-      "reason": "순매수 상위 10에서 이탈"
-    }
-  ],
-  "new_candidates": [
     {
       "stock_code": "034020",
       "stock_name": "두산에너빌리티",
       "tech": {
         "정배열": false,
-        "거래량급증": true,
+        "거래량급증": false,
         "20일모멘텀": true,
         "RSI과열아님": true,
         "변동성수축(VCP)": true,
-        "RSI값": 60.6
+        "RSI값": 59.0
       },
-      "transition": true,
-      "passed": 4,
+      "transition": false,
+      "passed": 3,
       "total": 5,
       "risky_disclosures": [],
-      "current_price": 51200.0,
-      "day_pct": 4.92
+      "current_price": 52050.0,
+      "day_pct": 3.27,
+      "reason": "순매수 상위 10에서 이탈"
     },
     {
       "stock_code": "028050",
       "stock_name": "삼성E&A",
       "tech": {
         "정배열": true,
-        "거래량급증": true,
+        "거래량급증": false,
         "20일모멘텀": true,
         "RSI과열아님": false,
         "변동성수축(VCP)": true,
-        "RSI값": 76.9
+        "RSI값": 78.2
       },
-      "transition": true,
+      "transition": false,
+      "passed": 3,
+      "total": 5,
+      "risky_disclosures": [],
+      "current_price": 71900.0,
+      "day_pct": 0.14,
+      "reason": "순매수 상위 10에서 이탈"
+    },
+    {
+      "stock_code": "054920",
+      "stock_name": "한컴위드",
+      "tech": {
+        "정배열": true,
+        "거래량급증": false,
+        "20일모멘텀": true,
+        "RSI과열아님": true,
+        "변동성수축(VCP)": true,
+        "RSI값": 66.0
+      },
+      "transition": false,
       "passed": 4,
       "total": 5,
       "risky_disclosures": [],
-      "current_price": 72500.0,
-      "day_pct": 5.99
+      "current_price": 6470.0,
+      "day_pct": -7.57,
+      "reason": "순매수 상위 10에서 이탈"
     },
     {
       "stock_code": "122350",
@@ -106,32 +68,53 @@
         "20일모멘텀": true,
         "RSI과열아님": false,
         "변동성수축(VCP)": false,
-        "RSI값": 88.1
+        "RSI값": 86.6
+      },
+      "transition": false,
+      "passed": 3,
+      "total": 5,
+      "risky_disclosures": [],
+      "current_price": 2185.0,
+      "day_pct": 0.23,
+      "reason": "순매수 상위 10에서 이탈"
+    }
+  ],
+  "new_candidates": [
+    {
+      "stock_code": "046970",
+      "stock_name": "우리로",
+      "tech": {
+        "정배열": false,
+        "거래량급증": true,
+        "20일모멘텀": true,
+        "RSI과열아님": true,
+        "변동성수축(VCP)": false,
+        "RSI값": 61.5
       },
       "transition": true,
       "passed": 3,
       "total": 5,
       "risky_disclosures": [],
-      "current_price": 2265.0,
-      "day_pct": 4.62
+      "current_price": 7660.0,
+      "day_pct": 7.13
     },
     {
-      "stock_code": "054920",
-      "stock_name": "한컴위드",
+      "stock_code": "005380",
+      "stock_name": "현대차",
       "tech": {
-        "정배열": true,
+        "정배열": false,
         "거래량급증": true,
         "20일모멘텀": true,
-        "RSI과열아님": false,
-        "변동성수축(VCP)": true,
-        "RSI값": 72.1
+        "RSI과열아님": true,
+        "변동성수축(VCP)": false,
+        "RSI값": 67.2
       },
       "transition": true,
-      "passed": 4,
+      "passed": 3,
       "total": 5,
       "risky_disclosures": [],
-      "current_price": 7100.0,
-      "day_pct": 8.9
+      "current_price": 313000.0,
+      "day_pct": 14.86
     }
   ]
 }
