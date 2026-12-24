@@ -1,101 +1,64 @@
 {
-  "checked_at": "2026-12-23T20:42:49+09:00",
+  "checked_at": "2026-12-24T15:40:06+09:00",
   "kept": [],
   "excluded": [
-    {
-      "stock_code": "016090",
-      "stock_name": "대현",
-      "tech": {
-        "정배열": true,
-        "거래량급증": false,
-        "20일모멘텀": true,
-        "RSI과열아님": false,
-        "변동성수축(VCP)": true,
-        "RSI값": 78.8
-      },
-      "transition": false,
-      "passed": 3,
-      "total": 5,
-      "risky_disclosures": [],
-      "current_price": 1794.0,
-      "day_pct": -0.44,
-      "reason": "순매수 상위 10에서 이탈"
-    },
-    {
-      "stock_code": "053030",
-      "stock_name": "바이넥스",
-      "tech": {
-        "정배열": true,
-        "거래량급증": false,
-        "20일모멘텀": true,
-        "RSI과열아님": true,
-        "변동성수축(VCP)": false,
-        "RSI값": 51.6
-      },
-      "transition": false,
-      "passed": 3,
-      "total": 5,
-      "risky_disclosures": [],
-      "current_price": 8300.0,
-      "day_pct": -0.48,
-      "reason": "순매수 상위 10에서 이탈"
-    },
-    {
-      "stock_code": "001230",
-      "stock_name": "동국홀딩스",
-      "tech": {
-        "정배열": false,
-        "거래량급증": true,
-        "20일모멘텀": true,
-        "RSI과열아님": false,
-        "변동성수축(VCP)": false,
-        "RSI값": 79.2
-      },
-      "transition": true,
-      "passed": 2,
-      "total": 5,
-      "risky_disclosures": [],
-      "current_price": 2255.0,
-      "day_pct": 8.41,
-      "reason": "순매수 상위 10에서 이탈"
-    }
-  ],
-  "new_candidates": [
     {
       "stock_code": "018880",
       "stock_name": "한온시스템",
       "tech": {
         "정배열": true,
-        "거래량급증": true,
+        "거래량급증": false,
         "20일모멘텀": true,
         "RSI과열아님": true,
         "변동성수축(VCP)": true,
-        "RSI값": 61.5
+        "RSI값": 69.3
       },
-      "transition": true,
-      "passed": 5,
+      "transition": false,
+      "passed": 4,
       "total": 5,
       "risky_disclosures": [],
-      "current_price": 3930.0,
-      "day_pct": 5.93
+      "current_price": 3850.0,
+      "day_pct": -1.91,
+      "reason": "순매수 상위 10에서 이탈"
     },
     {
       "stock_code": "034020",
       "stock_name": "두산에너빌리티",
       "tech": {
         "정배열": false,
+        "거래량급증": false,
+        "20일모멘텀": true,
+        "RSI과열아님": false,
+        "변동성수축(VCP)": false,
+        "RSI값": 70.1
+      },
+      "transition": false,
+      "passed": 1,
+      "total": 5,
+      "risky_disclosures": [],
+      "current_price": 54900.0,
+      "day_pct": -1.79,
+      "reason": "순매수 상위 10에서 이탈"
+    }
+  ],
+  "new_candidates": [
+    {
+      "stock_code": "027360",
+      "stock_name": "아주IB투자",
+      "tech": {
+        "정배열": true,
         "거래량급증": true,
         "20일모멘텀": true,
-        "RSI과열아님": true,
+        "RSI과열아님": false,
         "변동성수축(VCP)": false,
-        "RSI값": 56.6
+        "RSI값": 80.6
       },
       "transition": true,
       "passed": 3,
       "total": 5,
       "risky_disclosures": [],
-      "current_price": 57200.0,
-      "day_pct": 10.21
+      "current_price": 5160.0,
+      "day_pct": 25.24
     }
   ]
 }
