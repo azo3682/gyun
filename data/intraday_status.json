@@ -1,25 +1,45 @@
 {
-  "checked_at": "2026-12-25T21:40:53+09:00",
-  "kept": [
+  "checked_at": "2026-12-28T16:24:00+09:00",
+  "kept": [],
+  "excluded": [
     {
       "stock_code": "027360",
       "stock_name": "아주IB투자",
       "tech": {
         "정배열": true,
-        "거래량급증": true,
+        "거래량급증": false,
         "20일모멘텀": true,
         "RSI과열아님": false,
         "변동성수축(VCP)": false,
-        "RSI값": 80.2
+        "RSI값": 80.0
+      },
+      "transition": false,
+      "passed": 2,
+      "total": 5,
+      "risky_disclosures": [],
+      "current_price": 4955.0,
+      "day_pct": -3.97,
+      "reason": "순매수 상위 10에서 이탈"
+    }
+  ],
+  "new_candidates": [
+    {
+      "stock_code": "003280",
+      "stock_name": "흥아해운",
+      "tech": {
+        "정배열": false,
+        "거래량급증": true,
+        "20일모멘텀": true,
+        "RSI과열아님": true,
+        "변동성수축(VCP)": false,
+        "RSI값": 63.3
       },
       "transition": true,
       "passed": 3,
       "total": 5,
       "risky_disclosures": [],
-      "current_price": 5090.0,
-      "day_pct": 23.54
+      "current_price": 1642.0,
+      "day_pct": 10.65
     }
-  ],
-  "excluded": [],
-  "new_candidates": []
+  ]
 }
