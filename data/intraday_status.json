@@ -1,45 +1,81 @@
 {
-  "checked_at": "2026-12-28T23:54:14+09:00",
+  "checked_at": "2026-12-29T16:38:41+09:00",
   "kept": [],
   "excluded": [
-    {
-      "stock_code": "027360",
-      "stock_name": "아주IB투자",
-      "tech": {
-        "정배열": true,
-        "거래량급증": false,
-        "20일모멘텀": true,
-        "RSI과열아님": false,
-        "변동성수축(VCP)": false,
-        "RSI값": 80.1
-      },
-      "transition": false,
-      "passed": 2,
-      "total": 5,
-      "risky_disclosures": [],
-      "current_price": 4990.0,
-      "day_pct": -3.29,
-      "reason": "순매수 상위 10에서 이탈"
-    }
-  ],
-  "new_candidates": [
     {
       "stock_code": "003280",
       "stock_name": "흥아해운",
       "tech": {
         "정배열": false,
         "거래량급증": true,
-        "20일모멘텀": true,
+        "20일모멘텀": false,
         "RSI과열아님": true,
         "변동성수축(VCP)": false,
-        "RSI값": 52.4
+        "RSI값": 42.0
+      },
+      "transition": true,
+      "passed": 2,
+      "total": 5,
+      "risky_disclosures": [],
+      "current_price": 1528.0,
+      "day_pct": 1.26,
+      "reason": "순매수 상위 10에서 이탈"
+    }
+  ],
+  "new_candidates": [
+    {
+      "stock_code": "009830",
+      "stock_name": "한화솔루션",
+      "tech": {
+        "정배열": false,
+        "거래량급증": true,
+        "20일모멘텀": true,
+        "RSI과열아님": false,
+        "변동성수축(VCP)": false,
+        "RSI값": 72.6
+      },
+      "transition": true,
+      "passed": 2,
+      "total": 5,
+      "risky_disclosures": [],
+      "current_price": 27750.0,
+      "day_pct": 22.25
+    },
+    {
+      "stock_code": "347700",
+      "stock_name": "스피어",
+      "tech": {
+        "정배열": true,
+        "거래량급증": true,
+        "20일모멘텀": true,
+        "RSI과열아님": false,
+        "변동성수축(VCP)": false,
+        "RSI값": 78.9
       },
       "transition": true,
       "passed": 3,
       "total": 5,
       "risky_disclosures": [],
-      "current_price": 1559.0,
-      "day_pct": 5.05
+      "current_price": 31300.0,
+      "day_pct": 22.27
+    },
+    {
+      "stock_code": "272210",
+      "stock_name": "한화시스템",
+      "tech": {
+        "정배열": true,
+        "거래량급증": true,
+        "20일모멘텀": true,
+        "RSI과열아님": false,
+        "변동성수축(VCP)": false,
+        "RSI값": 76.4
+      },
+      "transition": true,
+      "passed": 3,
+      "total": 5,
+      "risky_disclosures": [],
+      "current_price": 79200.0,
+      "day_pct": 12.98
     }
   ]
 }
