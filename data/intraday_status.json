@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-30T16:12:25+09:00",
+  "checked_at": "2026-12-30T18:46:03+09:00",
   "kept": [],
   "excluded": [
     {
@@ -11,14 +11,14 @@
         "20일모멘텀": true,
         "RSI과열아님": false,
         "변동성수축(VCP)": false,
-        "RSI값": 78.5
+        "RSI값": 78.4
       },
       "transition": false,
       "passed": 2,
       "total": 5,
       "risky_disclosures": [],
-      "current_price": 31400.0,
-      "day_pct": 0.48,
+      "current_price": 31300.0,
+      "day_pct": 0.16,
       "reason": "전환신호 소멸"
     },
     {
@@ -55,8 +55,8 @@
       "passed": 2,
       "total": 5,
       "risky_disclosures": [],
-      "current_price": 27150.0,
-      "day_pct": -0.18,
+      "current_price": 27100.0,
+      "day_pct": -0.37,
       "reason": "전환신호 소멸"
     },
     {
@@ -68,7 +68,7 @@
         "20일모멘텀": true,
         "RSI과열아님": false,
         "변동성수축(VCP)": false,
-        "RSI값": 73.4
+        "RSI값": 73.7
       },
       "transition": true,
       "passed": 2,
@@ -76,12 +76,30 @@
       "risky_disclosures": [
         "20261130 유상증자결정(종속회사의주요경영사항)              "
       ],
-      "current_price": 37850.0,
-      "day_pct": 7.68,
+      "current_price": 38000.0,
+      "day_pct": 8.11,
       "reason": "순매수 상위 10에서 이탈"
     }
   ],
   "new_candidates": [
+    {
+      "stock_code": "203650",
+      "stock_name": "드림시큐리티",
+      "tech": {
+        "정배열": true,
+        "거래량급증": true,
+        "20일모멘텀": true,
+        "RSI과열아님": true,
+        "변동성수축(VCP)": true,
+        "RSI값": 63.1
+      },
+      "transition": true,
+      "passed": 5,
+      "total": 5,
+      "risky_disclosures": [],
+      "current_price": 4025.0,
+      "day_pct": 8.05
+    },
     {
       "stock_code": "028670",
       "stock_name": "팬오션",
@@ -91,14 +109,14 @@
         "20일모멘텀": true,
         "RSI과열아님": true,
         "변동성수축(VCP)": false,
-        "RSI값": 49.5
+        "RSI값": 50.5
       },
       "transition": true,
       "passed": 3,
       "total": 5,
       "risky_disclosures": [],
-      "current_price": 5820.0,
-      "day_pct": 9.19
+      "current_price": 5860.0,
+      "day_pct": 9.94
     },
     {
       "stock_code": "011200",
@@ -109,14 +127,14 @@
         "20일모멘텀": true,
         "RSI과열아님": true,
         "변동성수축(VCP)": false,
-        "RSI값": 47.9
+        "RSI값": 47.5
       },
       "transition": true,
       "passed": 4,
       "total": 5,
       "risky_disclosures": [],
-      "current_price": 24600.0,
-      "day_pct": 3.8
+      "current_price": 24550.0,
+      "day_pct": 3.59
     }
   ]
 }
