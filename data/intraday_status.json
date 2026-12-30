@@ -1,63 +1,25 @@
 {
-  "checked_at": "2026-12-29T23:01:45+09:00",
+  "checked_at": "2026-12-30T16:12:25+09:00",
   "kept": [],
   "excluded": [
-    {
-      "stock_code": "003280",
-      "stock_name": "흥아해운",
-      "tech": {
-        "정배열": false,
-        "거래량급증": true,
-        "20일모멘텀": false,
-        "RSI과열아님": true,
-        "변동성수축(VCP)": false,
-        "RSI값": 44.0
-      },
-      "transition": true,
-      "passed": 2,
-      "total": 5,
-      "risky_disclosures": [],
-      "current_price": 1537.0,
-      "day_pct": 1.86,
-      "reason": "순매수 상위 10에서 이탈"
-    }
-  ],
-  "new_candidates": [
-    {
-      "stock_code": "009830",
-      "stock_name": "한화솔루션",
-      "tech": {
-        "정배열": false,
-        "거래량급증": true,
-        "20일모멘텀": true,
-        "RSI과열아님": false,
-        "변동성수축(VCP)": false,
-        "RSI값": 71.4
-      },
-      "transition": true,
-      "passed": 2,
-      "total": 5,
-      "risky_disclosures": [],
-      "current_price": 27350.0,
-      "day_pct": 20.48
-    },
     {
       "stock_code": "347700",
       "stock_name": "스피어",
       "tech": {
         "정배열": true,
-        "거래량급증": true,
+        "거래량급증": false,
         "20일모멘텀": true,
         "RSI과열아님": false,
         "변동성수축(VCP)": false,
-        "RSI값": 79.2
+        "RSI값": 78.5
       },
-      "transition": true,
-      "passed": 3,
+      "transition": false,
+      "passed": 2,
       "total": 5,
       "risky_disclosures": [],
-      "current_price": 31550.0,
-      "day_pct": 23.24
+      "current_price": 31400.0,
+      "day_pct": 0.48,
+      "reason": "전환신호 소멸"
     },
     {
       "stock_code": "272210",
@@ -68,14 +30,93 @@
         "20일모멘텀": true,
         "RSI과열아님": false,
         "변동성수축(VCP)": false,
-        "RSI값": 76.4
+        "RSI값": 75.9
       },
       "transition": true,
       "passed": 3,
       "total": 5,
       "risky_disclosures": [],
-      "current_price": 79100.0,
-      "day_pct": 12.84
+      "current_price": 81000.0,
+      "day_pct": 2.14,
+      "reason": "순매수 상위 10에서 이탈"
+    },
+    {
+      "stock_code": "009830",
+      "stock_name": "한화솔루션",
+      "tech": {
+        "정배열": false,
+        "거래량급증": true,
+        "20일모멘텀": true,
+        "RSI과열아님": false,
+        "변동성수축(VCP)": false,
+        "RSI값": 72.9
+      },
+      "transition": false,
+      "passed": 2,
+      "total": 5,
+      "risky_disclosures": [],
+      "current_price": 27150.0,
+      "day_pct": -0.18,
+      "reason": "전환신호 소멸"
+    },
+    {
+      "stock_code": "178320",
+      "stock_name": "서진시스템",
+      "tech": {
+        "정배열": false,
+        "거래량급증": true,
+        "20일모멘텀": true,
+        "RSI과열아님": false,
+        "변동성수축(VCP)": false,
+        "RSI값": 73.4
+      },
+      "transition": true,
+      "passed": 2,
+      "total": 5,
+      "risky_disclosures": [
+        "20261130 유상증자결정(종속회사의주요경영사항)              "
+      ],
+      "current_price": 37850.0,
+      "day_pct": 7.68,
+      "reason": "순매수 상위 10에서 이탈"
+    }
+  ],
+  "new_candidates": [
+    {
+      "stock_code": "028670",
+      "stock_name": "팬오션",
+      "tech": {
+        "정배열": false,
+        "거래량급증": true,
+        "20일모멘텀": true,
+        "RSI과열아님": true,
+        "변동성수축(VCP)": false,
+        "RSI값": 49.5
+      },
+      "transition": true,
+      "passed": 3,
+      "total": 5,
+      "risky_disclosures": [],
+      "current_price": 5820.0,
+      "day_pct": 9.19
+    },
+    {
+      "stock_code": "011200",
+      "stock_name": "HMM",
+      "tech": {
+        "정배열": true,
+        "거래량급증": true,
+        "20일모멘텀": true,
+        "RSI과열아님": true,
+        "변동성수축(VCP)": false,
+        "RSI값": 47.9
+      },
+      "transition": true,
+      "passed": 4,
+      "total": 5,
+      "risky_disclosures": [],
+      "current_price": 24600.0,
+      "day_pct": 3.8
     }
   ]
 }
