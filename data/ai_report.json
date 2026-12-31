@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_at": "2026-12-30 23:47",
-  "phase": "장 마감 후 — 오늘 가격 확정 (일별 수급은 증권사 제공 시점에 따라 아직 어제까지일 수 있음)",
+  "generated_at": "2026-12-31 12:47",
+  "phase": "장중 — 가격은 실시간, 수급은 정해진 시각에만 갱신되는 잠정 값",
   "notes": [],
   "counts": {
    "universe": 14,
@@ -14,6 +14,8 @@
    "name": "드림시큐리티",
    "sources": [
     "순매수 상위 1위",
+    "신호 추적(2026-12-30 전환신호)",
+    "신호 추적(2026-12-30 거래량·수급 동시)",
     "거래량 상위 1위"
    ],
    "ranking": {
@@ -135,15 +137,7 @@
      "aligned": true,
      "ma60_rising": true
     },
-    "recent_disclosures": [
-     {
-      "date": "20261223",
-      "title": "주식등의대량보유상황보고서(일반)",
-      "rcp_no": "20261223000727",
-      "category": "기타",
-      "tone": "neutral"
-     }
-    ],
+    "recent_disclosures": [],
     "disclosure_summary": {
      "tags": [],
      "neg": [],
@@ -182,7 +176,8 @@
    "code": "028670",
    "name": "팬오션",
    "sources": [
-    "순매수 상위 2위"
+    "순매수 상위 2위",
+    "신호 추적(2026-12-30 전환신호)"
    ],
    "ranking": {
     "buy_rank": 2,
@@ -342,7 +337,8 @@
    "code": "011200",
    "name": "HMM",
    "sources": [
-    "순매수 상위 3위"
+    "순매수 상위 3위",
+    "신호 추적(2026-12-30 전환신호)"
    ],
    "ranking": {
     "buy_rank": 3,
@@ -987,22 +983,12 @@
      "aligned": false,
      "ma60_rising": false
     },
-    "recent_disclosures": [
-     {
-      "date": "20261223",
-      "title": "회사분할결정(종속회사의주요경영사항)",
-      "rcp_no": "20261223800117",
-      "category": "구조변경",
-      "tone": "neutral"
-     }
-    ],
+    "recent_disclosures": [],
     "disclosure_summary": {
-     "tags": [
-      "구조변경"
-     ],
+     "tags": [],
      "neg": [],
      "risk": false,
-     "text": "구조변경"
+     "text": "—"
     }
    },
    "scores": {
@@ -1317,22 +1303,7 @@
      "aligned": true,
      "ma60_rising": false
     },
-    "recent_disclosures": [
-     {
-      "date": "20261223",
-      "title": "[기재정정]투자판단관련주요경영사항              (치료제 개발 관련 지식재산권 확보 협약 체결)",
-      "rcp_no": "20261223900543",
-      "category": "기타",
-      "tone": "neutral"
-     },
-     {
-      "date": "20261223",
-      "title": "[기재정정]투자판단관련주요경영사항              (신약 공동개발 및 지식재산권 양수도 예약 관련 약정 체결)",
-      "rcp_no": "20261223900538",
-      "category": "기타",
-      "tone": "neutral"
-     }
-    ],
+    "recent_disclosures": [],
     "disclosure_summary": {
      "tags": [],
      "neg": [],
@@ -1501,38 +1472,13 @@
       "rcp_no": "20261229800603",
       "category": "기타",
       "tone": "neutral"
-     },
-     {
-      "date": "20261223",
-      "title": "주요사항보고서(자기주식처분결정)",
-      "rcp_no": "20261223000695",
-      "category": "자사주 처분",
-      "tone": "neg"
-     },
-     {
-      "date": "20261223",
-      "title": "특수관계인과의내부거래",
-      "rcp_no": "20261223000481",
-      "category": "기타",
-      "tone": "neutral"
-     },
-     {
-      "date": "20261223",
-      "title": "동일인등출자계열회사와의상품ㆍ용역거래",
-      "rcp_no": "20261223000476",
-      "category": "기타",
-      "tone": "neutral"
      }
     ],
     "disclosure_summary": {
-     "tags": [
-      "자사주 처분"
-     ],
-     "neg": [
-      "자사주 처분"
-     ],
-     "risk": true,
-     "text": "⚠️자사주 처분"
+     "tags": [],
+     "neg": [],
+     "risk": false,
+     "text": "—"
     }
    },
    "scores": {
@@ -1886,20 +1832,6 @@
       "rcp_no": "20261230800073",
       "category": "수주·공급계약",
       "tone": "pos"
-     },
-     {
-      "date": "20261223",
-      "title": "[기재정정]타법인주식및출자증권처분결정(종속회사의주요경영사항)",
-      "rcp_no": "20261223800545",
-      "category": "기타",
-      "tone": "neutral"
-     },
-     {
-      "date": "20261223",
-      "title": "단일판매ㆍ공급계약체결",
-      "rcp_no": "20261223800388",
-      "category": "수주·공급계약",
-      "tone": "pos"
      }
     ],
     "disclosure_summary": {
@@ -2049,9 +1981,7 @@
     "daily_ok": true,
     "estimate_ok": true
    },
-   "disclosures": [
-    "20261130 유상증자결정(종속회사의주요경영사항)              "
-   ],
+   "disclosures": [],
    "context": {
     "sector": "전기·전자",
     "momentum": {
@@ -2122,7 +2052,6 @@
    "name": "삼성전자",
    "sources": [
     "신호 추적(2026-12-28 거래량·수급 동시)",
-    "신호 추적(2026-12-24 거래량·수급 동시)",
     "거래량 상위 7위"
    ],
    "ranking": {
@@ -2247,6 +2176,13 @@
      "ma60_rising": false
     },
     "recent_disclosures": [
+     {
+      "date": "20261231",
+      "title": "임원ㆍ주요주주특정증권등소유상황보고서",
+      "rcp_no": "20261231000024",
+      "category": "기타",
+      "tone": "neutral"
+     },
      {
       "date": "20261230",
       "title": "임원ㆍ주요주주특정증권등소유상황보고서",
